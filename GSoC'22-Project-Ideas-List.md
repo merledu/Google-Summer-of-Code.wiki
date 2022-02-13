@@ -6,6 +6,8 @@ We encourage you to join our [Gitter Chat Room](https://gitter.im/merledu/summer
 
 **Difficulty:** Medium
 
+**Required Skillset:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
+
 ## Overview:
 ### CAN
 CAN stands for "Controller Area Network". It is a serial bus protocol used in a network where data has to travel long distance. eg. cars, planes, drones, bikes, etc. It has a special ability to avoid collision between the data packets. It is a carrier-sense, multiple-access protocol with collision detection and arbitration on message priority (CSMA/CD+AMP). CSMA means that each node on a bus must wait for a prescribed period of inactivity before attempting to send a message. It works on the broadcast transmission protocol.  
@@ -18,8 +20,5 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 * Integrate CAN bus controller with SoC.  
 * Student can use the available opensource IP of CAN bus controller. (if any)
 * Complete the testing of the interface and IP after integration.
-
-**Skill set needed:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
-
 
 
