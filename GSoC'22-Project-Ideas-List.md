@@ -1,0 +1,25 @@
+Welcome to the project ideas list for GSoC'22. You are allowed to choose any given project to work with us or you can suggest your own idea as well.
+
+We encourage you to join our [Gitter Chat Room](https://gitter.im/merledu/summer-projects) to discuss ideas.
+
+# Project 1 - Integrate CAN bus controller with Azadi-SoC
+
+**Difficulty:** Medium
+
+## Overview:
+### CAN
+CAN stands for "Controller Area Network". It is a serial bus protocol used in a network where data has to travel long distance. eg. cars, planes, drones, bikes, etc. It has a special ability to avoid collision between the data packets. It is a carrier-sense, multiple-access protocol with collision detection and arbitration on message priority (CSMA/CD+AMP). CSMA means that each node on a bus must wait for a prescribed period of inactivity before attempting to send a message. It works on the broadcast transmission protocol.  
+For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjsy5rL0_z1AhWpxYUKHcigCkwQFnoECAoQAw&url=https%3A%2F%2Fwww.ti.com%2Flit%2Fan%2Fsloa101b%2Fsloa101b.pdf&usg=AOvVaw1zhtudJjyLpvVQZjSReLhR).
+
+### Azadi-SoC
+[Azadi-SoC](https://github.com/merledu/azadi-new) is a low-end embedded class System on Chip. It integrates extended version of RISC-V based core. i.e. [lowrisc/ibex](https://www.github.com/lowrisc/ibex.git) and few peripherals using tilelink bus protocol. We want the support of CAN bus controller in our SoC as a Memory Map I/O (MMIO). 
+
+### What to do?
+* Integrate CAN bus controller with SoC.  
+* Student can use the available opensource IP of CAN bus controller. (if any)
+* Complete the testing of the interface and IP after integration.
+
+**Skill set needed:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
+
+
+
