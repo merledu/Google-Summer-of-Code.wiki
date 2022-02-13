@@ -1,1 +1,1 @@
-Welcome to the Google-Summer-of-Code wiki!
+Welcome to Micro Electronics Research Lab (MERL).
