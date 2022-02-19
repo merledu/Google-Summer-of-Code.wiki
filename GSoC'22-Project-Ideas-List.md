@@ -1,6 +1,6 @@
 Welcome to the project ideas list for GSoC'22. You are allowed to choose any given project to work with us or you can suggest your own idea as well.
 
-We encourage you to join our [Gitter Chat Room](https://gitter.im/merledu/summer-projects) to discuss ideas.
+We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merledu/summer-projects) to discuss ideas.
 
 # Project 1 - Integrate CAN bus controller with Azadi-SoC
 
@@ -20,5 +20,30 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 * Integrate CAN bus controller with SoC.  
 * Student can use the available opensource IP of CAN bus controller. (if any)
 * Complete the testing of the interface and IP after integration.
+
+**Mentors:** [Zeeshan Rafique](https://github.com/zeeshanrafique23), [Sajjad Ahmed](sajjadahmed677)
+
+**Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
+
+# Project 2 - Add FuseSoC support at SoC level for Azadi-SoC and Rebase ibex core with latest commit
+
+**Difficulty:** Easy
+
+**Required Skillset:** SystemVerilog / Verilog, Verilator, YAML, Python.
+
+## Overview:
+The Azadi-SoC is an opensource System on Chip which uses Ibex as a CPU. We have integrated a Floating Point Unit (FPU) with the older version of ibex which needs to be rebase with the latest commit. Also, the azadi-soc uses [FuseSoC](https://github.com/olofk/fusesoc) to manage file. The SoC supports FuseSoC on core/CPU level but need to be added at SoC level.
+
+This project is intended to:  
+1. Rebase ibex core with the latest commit hash.
+2. Add support for FuseSoC at SoC level.
+
+### Azadi-SoC
+[Azadi-SoC](https://github.com/merledu/azadi-new) is a low-end embedded class System on Chip. It integrates extended version of RISC-V based core. i.e. [lowrisc/ibex](https://www.github.com/lowrisc/ibex.git) and few peripherals using tilelink bus protocol. We want the support of CAN bus controller in our SoC as a Memory Map I/O (MMIO). 
+
+
+**Mentors:** [Zain Rizwan Khan](https://github.com/zainrizwankhan)
+
+**Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
 
