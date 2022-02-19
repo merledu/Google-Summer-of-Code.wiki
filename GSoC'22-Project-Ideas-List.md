@@ -42,7 +42,7 @@ This project is intended to:
 [Azadi-SoC](https://github.com/merledu/azadi-new) is a low-end embedded class System on Chip. It integrates extended version of RISC-V based core. i.e. [lowrisc/ibex](https://www.github.com/lowrisc/ibex.git) and few peripherals using tilelink bus protocol. We want the support of CAN bus controller in our SoC as a Memory Map I/O (MMIO). 
 
 
-**Mentors:** [Zain Rizwan Khan](https://github.com/zainrizwankhan)
+**Mentors:** [Zain Rizwan Khan](https://github.com/zainrizwankhan), [Zeeshan Rafique](https://github.com/zeeshanrafique23)
 
 **Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
