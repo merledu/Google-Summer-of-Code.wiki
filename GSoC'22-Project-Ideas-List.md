@@ -46,4 +46,15 @@ This project is intended to:
 
 **Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
+# Project3 - Verification of SRAM based TCAM IP
 
+**Difficulty:** Hard
+
+**Required Skillset:** Python, EDA tools, Verilog.
+
+## Overview:
+Build a verification environment for SRAM-based TCAM IP to test the behavior of the design. The project includes
+1. Building a reference environment of a TCAM.
+2. Comparator logic to compare the results from the reference model and the TCAM IP after a specific search query is stimulated to both the reference model and design under test.
+
+**Outcome:** Build a python based verification environment for TCAM IP.
