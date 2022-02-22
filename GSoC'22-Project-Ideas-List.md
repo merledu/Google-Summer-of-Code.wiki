@@ -46,7 +46,7 @@ This project is intended to:
 
 **Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
-# Project3 - Verification of SRAM based TCAM IP
+# Project 3 - Verification of SRAM based TCAM IP
 
 **Difficulty:** Hard
 
