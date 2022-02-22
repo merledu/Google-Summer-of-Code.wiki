@@ -72,11 +72,26 @@ TCAM (ternary content-addressable memory) is a specialized type of high-speed me
 **Required Skillset:** Python, EDA tools, Verilog.
 
 ## Overview:
-TCAM(ternary content addressable memory) is specialized memory used for high-speed IP lookup in routers. The term T(ternary) refers to the memory's ability to store data in 3 states 0, 1 and X, which makes it to be used in various applications.
+[TCAM](https://etherealmind.com/basics-what-is-ternary-content-address-memory-tcam/)(ternary content addressable memory) is specialized memory used for high-speed IP lookup in routers. The term T(ternary) refers to the memory's ability to store data in 3 states 0, 1 and X, which makes it to be used in various applications.
 But the classical TCAM is really expensive, acquires a large area(16T cell) and has high power consumption and is not openly available. Unlike SRAM which is cheap, power efficient, requires less area(6T cell) and has mass production ratio.
 There is sufficient work done on mimicking the TCAM behavior on srams using block rams of FPGAs but it's never done on ACIS. Because manufacturable SRAMs and PDKs were not openly available before Google’s Open MPW shuttle in 2020.
 
-The project is the first of its kind and is aimed to design an SRAM-based TCAM compiler which uses the sram model generated with OpenRam compiler to generate configurable TCAM blocks. It has two parts.
-Mapping of a TCAM table(data that needs to be written in tcam) to SRAM table(mapped data that needs to be written in sram).
-Writing a logic around sram to mimic the behavior of the TCAM.
+The project is the first of its kind and is aimed to design an SRAM-based TCAM compiler which uses the sram model generated with [OpenRam](https://github.com/VLSIDA/OpenRAM) compiler to generate configurable TCAM blocks. It has two parts.
+1. Mapping of a TCAM table(data that needs to be written in tcam) to SRAM table(mapped data that needs to be written in sram).
+2. Writing a logic around sram to mimic the behavior of the TCAM.
 
+### Table Mapping:
+![image](https://user-images.githubusercontent.com/36025181/155196674-d6a57d56-4a4f-41ea-b21b-ead1898ba472.png)
+![image](https://user-images.githubusercontent.com/36025181/155196744-d77e3379-2d24-4081-9e87-2d83c0f73b66.png)
+
+### Block Diagram:
+![image](https://user-images.githubusercontent.com/36025181/155196863-663f51c0-8717-4125-89ef-7ec69d1b84b4.png)
+
+**Languages and Tools:** Python, Systemverilog, Verilator, OpenRam Compiler.
+
+**Outcomes:** The project outcomes are.
+1. Python based TCAM compiler which can generate sv RTL with different configurations of TCAM blocks.
+2. A table mapping utility which accepts the TCAM table and outputs the sram data table.
+
+**Reference:**
+Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017) 
