@@ -90,7 +90,7 @@ The project is the first of its kind and is aimed to design an SRAM-based TCAM c
 **Languages and Tools:** Python, Systemverilog, Verilator, OpenRam Compiler.
 
 **Outcomes:** The project outcomes are.
-1. Python based TCAM compiler which can generate sv RTL with different configurations of TCAM blocks.
+1. Python based TCAM compiler which can generate Verilog RTL with different configurations of TCAM blocks + Synthesis scripts.
 2. A table mapping utility which accepts the TCAM table and outputs the sram data table.
 
 **Mentors:** [Ali Ahmed](https://github.com/aliahmedphd), [Sajjad Ahmed](https://github.com/sajjadahmed677)
