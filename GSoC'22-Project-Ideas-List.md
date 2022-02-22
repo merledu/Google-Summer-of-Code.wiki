@@ -62,6 +62,21 @@ TCAM (ternary content-addressable memory) is a specialized type of high-speed me
 
 **Outcome:** Build a python based verification environment for TCAM IP.
 
-
 **Mentors:** [Auringzaib Sabir](https://github.com/AuringzaibSabir), [Ali Ahmed](https://github.com/aliahmedphd)
+
+# Project 4 - OpenTCAM(SRAM-based TCAM Compiler)
+
+
+**Difficulty:** Hard
+
+**Required Skillset:** Python, EDA tools, Verilog.
+
+## Overview:
+TCAM(ternary content addressable memory) is specialized memory used for high-speed IP lookup in routers. The term T(ternary) refers to the memory's ability to store data in 3 states 0, 1 and X, which makes it to be used in various applications.
+But the classical TCAM is really expensive, acquires a large area(16T cell) and has high power consumption and is not openly available. Unlike SRAM which is cheap, power efficient, requires less area(6T cell) and has mass production ratio.
+There is sufficient work done on mimicking the TCAM behavior on srams using block rams of FPGAs but it's never done on ACIS. Because manufacturable SRAMs and PDKs were not openly available before Google’s Open MPW shuttle in 2020.
+
+The project is the first of its kind and is aimed to design an SRAM-based TCAM compiler which uses the sram model generated with OpenRam compiler to generate configurable TCAM blocks. It has two parts.
+Mapping of a TCAM table(data that needs to be written in tcam) to SRAM table(mapped data that needs to be written in sram).
+Writing a logic around sram to mimic the behavior of the TCAM.
 
