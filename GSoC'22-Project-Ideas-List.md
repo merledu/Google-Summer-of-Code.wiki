@@ -98,7 +98,7 @@ The project is the first of its kind and is aimed to design an SRAM-based TCAM c
 **Reference:**
 Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017) 
 
-# Project5 - Integration of Compressed (C) extension in NucleusRV Core
+# Project 5 - Integration of Compressed (C) extension in NucleusRV Core
 
 **Difficulty:** Medium
 
