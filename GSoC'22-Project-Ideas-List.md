@@ -21,7 +21,7 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 * Student can use the available opensource IP of CAN bus controller. (if any)
 * Complete the testing of the interface and IP after integration.
 
-**Mentors:** [Zeeshan Rafique](https://github.com/zeeshanrafique23), [Sajjad Ahmed](sajjadahmed677)
+**Mentors:** [Zeeshan Rafique](https://github.com/zeeshanrafique23), [Sajjad Ahmed](https://github.com/sajjadahmed677)
 
 **Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
