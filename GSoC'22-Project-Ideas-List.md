@@ -22,6 +22,12 @@ The SoC-Now generator furthermore uses two Frameworks Caravan and Jigsaw, for co
 ### Compressed (C) Extension:
 RISC-V ISA contains an extension for compressed instructions, which means instructions that can be executed using only half of the resources. The basic 32-bit instruction is compressed to support only 16-bit space. Henceforth reducing the resource consumption to half and increasing the throughput of core to double (means instead of 1 32-bit instruction, the core can now execute two 16-bit instructions at one time because only the instruction is being compressed, the core stays put to support the 32-bits). Not all instructions can be allowed to be compressed, but most instructions do get compressed but on certain conditions. The hardware of the core shall be designed in such a way that it can read if an instruction coming into the core from the instruction memory is either a full 32-bit instruction of two 16-bit compressed instructions and then perform their operations according to their desired specs defined and standardized by the RISC-V.
 
+**Expected Outcomes:** 
+* Implement 23 instruction of RISC-V Compressed ISA in CHISEL.
+* Integrate implemented design with NucleusRV Core.
+* Pass all compliance test for verification.
+* Document the project.
+
 # Project 2 - Integrate CAN bus controller with Azadi-SoC
 
 **Difficulty:** Medium
@@ -42,9 +48,10 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 ### Azadi-SoC
 [Azadi-SoC](https://github.com/merledu/azadi-new) is a low-end embedded class System on Chip. It integrates extended version of RISC-V based core. i.e. [lowrisc/ibex](https://www.github.com/lowrisc/ibex.git) and few peripherals using tilelink bus protocol. We want the support of CAN bus controller in our SoC as a Memory Map I/O (MMIO). 
 
-### What to do?
+**Mentee can use the available opensource IP of CAN bus controller.**
+
+**Expected Outcomes:** 
 * Integrate CAN bus controller with SoC.  
-* Student can use the available opensource IP of CAN bus controller. (if any)
 * Complete the testing of the interface and IP after integration.
 
 # Project 3 - Add FuseSoC support at SoC level for Azadi-SoC and Rebase ibex core with latest commit
@@ -63,11 +70,16 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 The Azadi-SoC is an opensource System on Chip which uses Ibex as a CPU. We have integrated a Floating Point Unit (FPU) with the older version of ibex which needs to be rebase with the latest commit. Also, the azadi-soc uses [FuseSoC](https://github.com/olofk/fusesoc) to manage file. The SoC supports FuseSoC on core/CPU level but need to be added at SoC level.
 
 This project is intended to:  
-1. Rebase ibex core with the latest commit hash.
+1. Rebase ibex core with the latest commit hash, this will be little hard because we have made many changes in older version of ibex core.
 2. Add support for FuseSoC at SoC level.
 
 ### Azadi-SoC
 [Azadi-SoC](https://github.com/merledu/azadi-new) is a low-end embedded class System on Chip. It integrates extended version of RISC-V based core. i.e. [lowrisc/ibex](https://www.github.com/lowrisc/ibex.git) and few peripherals using tilelink bus protocol. We want the support of CAN bus controller in our SoC as a Memory Map I/O (MMIO). 
+
+**Expected Outcomes:** 
+* Able to build simulation model for Azadi-SoC using FuseSoC.
+* Able to generate and upload bitstream for Azadi-SoC using FuseSoC
+* Rebase iebx core with the latest comment.
 
 
 # Project 4 - OpenTCAM(SRAM-based TCAM Compiler)
@@ -96,9 +108,9 @@ The project is the first of its kind and is aimed to design an SRAM-based TCAM c
 ### Block Diagram:
 ![image](https://user-images.githubusercontent.com/36025181/155196863-663f51c0-8717-4125-89ef-7ec69d1b84b4.png)
 
-**Outcomes:** The project outcomes are.
-1. Python based TCAM compiler which can generate Verilog RTL with different configurations of TCAM blocks + Synthesis scripts.
-2. A table mapping utility which accepts the TCAM table and outputs the sram data table.
+**Expected Outcomes:** 
+* Python based TCAM compiler which can generate Verilog RTL with different configurations of TCAM blocks + Synthesis scripts.
+* A table mapping utility which accepts the TCAM table and outputs the sram data table.
 
 **Reference:**
 Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017) 
@@ -122,4 +134,5 @@ Build a verification environment for SRAM-based TCAM IP to test the behavior of 
 ### TCAM
 TCAM (ternary content-addressable memory) is a specialized type of high-speed memory that searches its entire contents in a single clock cycle. The term “ternary” refers to the memory's ability to store and query data using three different inputs: 0, 1 and X.
 
-**Outcome:** Build a python based verification environment for TCAM IP.
+**Expected Outcome:** 
+* Build a python based verification environment for TCAM IP.
