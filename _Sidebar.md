@@ -1,3 +1,4 @@
 - [[Home]]
 - GSoC'22
   - [[GSoC'22 Project Ideas List]]
+      - [[Project 1 - Integration of Compressed (C) extension in NucleusRV Core]]
