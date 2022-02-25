@@ -6,6 +6,8 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 
 **Difficulty:** Medium
 
+**Designation**: 175 hours
+
 **Required Skillset:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
 
 ## Overview:
@@ -29,6 +31,7 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 
 **Difficulty:** Easy
 
+
 **Required Skillset:** SystemVerilog / Verilog, Verilator, YAML, Python.
 
 ## Overview:
@@ -46,26 +49,7 @@ This project is intended to:
 
 **Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
-# Project 3 - Verification of SRAM based TCAM IP
-
-**Difficulty:** Hard
-
-**Required Skillset:** Python, EDA tools, Verilog.
-
-## Overview:
-Build a verification environment for SRAM-based TCAM IP to test the behavior of the design. The project includes
-1. Building a reference environment of a TCAM.
-2. Comparator logic to compare the results from the reference model and the TCAM IP after a specific search query is stimulated to both the reference model and design under test.
-
-### TCAM
-TCAM (ternary content-addressable memory) is a specialized type of high-speed memory that searches its entire contents in a single clock cycle. The term “ternary” refers to the memory's ability to store and query data using three different inputs: 0, 1 and X.
-
-**Outcome:** Build a python based verification environment for TCAM IP.
-
-**Mentors:** [Auringzaib Sabir](https://github.com/AuringzaibSabir), [Ali Ahmed](https://github.com/aliahmedphd)
-
-# Project 4 - OpenTCAM(SRAM-based TCAM Compiler)
-
+# Project 3 - OpenTCAM(SRAM-based TCAM Compiler)
 
 **Difficulty:** Hard
 
@@ -97,6 +81,26 @@ The project is the first of its kind and is aimed to design an SRAM-based TCAM c
 
 **Reference:**
 Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017) 
+
+
+# Project 4 - Verification of SRAM based TCAM IP
+
+**Difficulty:** Hard
+
+**Required Skillset:** Python, EDA tools, Verilog.
+
+## Overview:
+Build a verification environment for SRAM-based TCAM IP to test the behavior of the design. The project includes
+1. Building a reference environment of a TCAM.
+2. Comparator logic to compare the results from the reference model and the TCAM IP after a specific search query is stimulated to both the reference model and design under test.
+
+### TCAM
+TCAM (ternary content-addressable memory) is a specialized type of high-speed memory that searches its entire contents in a single clock cycle. The term “ternary” refers to the memory's ability to store and query data using three different inputs: 0, 1 and X.
+
+**Outcome:** Build a python based verification environment for TCAM IP.
+
+**Mentors:** [Auringzaib Sabir](https://github.com/AuringzaibSabir), [Ali Ahmed](https://github.com/aliahmedphd)
+
 
 # Project 5 - Integration of Compressed (C) extension in NucleusRV Core
 
