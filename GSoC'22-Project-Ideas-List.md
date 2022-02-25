@@ -10,7 +10,7 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 
 **Required Skills:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V.
 
-**Overview:** 
+## Overview: 
 ### NucleusRV Core:
 [NucleusRV](https://github.com/merledu/nucleusrv) is the RISC-V based Core that currently supports I and M extensions. It is used along with the SoC-Now SoC Generator that accepts parameters and generates an entire SoC comprising of a Core with selective extensions, devices which are selected via parameters and a Bus Interconnect that is used as the communication medium between the Core and the Devices, which is also selected by means of parameters.
 
