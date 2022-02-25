@@ -2,13 +2,33 @@ Welcome to the project ideas list for GSoC'22. You are allowed to choose any giv
 
 We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merledu/summer-projects) to discuss ideas.
 
-# Project 1 - Integrate CAN bus controller with Azadi-SoC
+# Project 1 - Integration of Compressed (C) extension in NucleusRV Core
+
+**Difficulty:** Medium
+
+**Designation**: 350 hours
+
+**Required Skills:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V.
+
+**Overview:** 
+### NucleusRV Core:
+[NucleusRV](https://github.com/merledu/nucleusrv) is the RISC-V based Core that currently supports I and M extensions. It is used along with the SoC-Now SoC Generator that accepts parameters and generates an entire SoC comprising of a Core with selective extensions, devices which are selected via parameters and a Bus Interconnect that is used as the communication medium between the Core and the Devices, which is also selected by means of parameters.
+
+Adding the support of Compressed (C) extension in NucleusRV Core would enable RISC-V to reach even more use-cases on the deeply embedded side. This way the SoC-Now generator’s scope will also expand so that now the parameter to include the C extension in the Core will become available. Henceforth increasing the value of the Generator and the Core standalone itself.
+The SoC-Now generator furthermore uses two Frameworks Caravan and Jigsaw, for connecting Buses and Devices respectively in any CHISEL Design/IP
+
+### Compressed (C) Extension:
+RISC-V ISA contains an extension for compressed instructions, which means instructions that can be executed using only half of the resources. The basic 32-bit instruction is compressed to support only 16-bit space. Henceforth reducing the resource consumption to half and increasing the throughput of core to double (means instead of 1 32-bit instruction, the core can now execute two 16-bit instructions at one time because only the instruction is being compressed, the core stays put to support the 32-bits). Not all instructions can be allowed to be compressed, but most instructions do get compressed but on certain conditions. The hardware of the core shall be designed in such a way that it can read if an instruction coming into the core from the instruction memory is either a full 32-bit instruction of two 16-bit compressed instructions and then perform their operations according to their desired specs defined and standardized by the RISC-V.
+
+**Mentors:** [Sajjad Ahmed](https://github.com/sajjadahmed677), [Usman Zain](https://github.com/usmnzain)
+
+# Project 2 - Integrate CAN bus controller with Azadi-SoC
 
 **Difficulty:** Medium
 
 **Designation**: 175 hours
 
-**Required Skillset:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
+**Required Skills:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
 
 ## Overview:
 ### CAN
@@ -27,12 +47,13 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 
 **Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
-# Project 2 - Add FuseSoC support at SoC level for Azadi-SoC and Rebase ibex core with latest commit
+# Project 3 - Add FuseSoC support at SoC level for Azadi-SoC and Rebase ibex core with latest commit
 
 **Difficulty:** Easy
 
+**Designation**: 175 hours
 
-**Required Skillset:** SystemVerilog / Verilog, Verilator, YAML, Python.
+**Required Skills:** SystemVerilog / Verilog, Verilator, YAML, Python.
 
 ## Overview:
 The Azadi-SoC is an opensource System on Chip which uses Ibex as a CPU. We have integrated a Floating Point Unit (FPU) with the older version of ibex which needs to be rebase with the latest commit. Also, the azadi-soc uses [FuseSoC](https://github.com/olofk/fusesoc) to manage file. The SoC supports FuseSoC on core/CPU level but need to be added at SoC level.
@@ -49,11 +70,13 @@ This project is intended to:
 
 **Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
-# Project 3 - OpenTCAM(SRAM-based TCAM Compiler)
+# Project 4 - OpenTCAM(SRAM-based TCAM Compiler)
 
 **Difficulty:** Hard
 
-**Required Skillset:** Python, EDA tools, Verilog.
+**Designation**: 350 hours
+
+**Required Skills:** Python, EDA tools, Verilog.
 
 ## Overview:
 [TCAM](https://etherealmind.com/basics-what-is-ternary-content-address-memory-tcam/)(ternary content addressable memory) is specialized memory used for high-speed IP lookup in routers. The term T(ternary) refers to the memory's ability to store data in 3 states 0, 1 and X, which makes it to be used in various applications.
@@ -83,11 +106,13 @@ The project is the first of its kind and is aimed to design an SRAM-based TCAM c
 Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017) 
 
 
-# Project 4 - Verification of SRAM based TCAM IP
+# Project 5 - Verification of SRAM based TCAM IP
 
 **Difficulty:** Hard
 
-**Required Skillset:** Python, EDA tools, Verilog.
+**Designation**: 175 hours
+
+**Required Skills:** Python, EDA tools, Verilog.
 
 ## Overview:
 Build a verification environment for SRAM-based TCAM IP to test the behavior of the design. The project includes
@@ -100,22 +125,3 @@ TCAM (ternary content-addressable memory) is a specialized type of high-speed me
 **Outcome:** Build a python based verification environment for TCAM IP.
 
 **Mentors:** [Auringzaib Sabir](https://github.com/AuringzaibSabir), [Ali Ahmed](https://github.com/aliahmedphd)
-
-
-# Project 5 - Integration of Compressed (C) extension in NucleusRV Core
-
-**Difficulty:** Medium
-
-**Required Skillset:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V.
-
-**Overview:** 
-### NucleusRV Core:
-[NucleusRV](https://github.com/merledu/nucleusrv) is the RISC-V based Core that currently supports I and M extensions. It is used along with the SoC-Now SoC Generator that accepts parameters and generates an entire SoC comprising of a Core with selective extensions, devices which are selected via parameters and a Bus Interconnect that is used as the communication medium between the Core and the Devices, which is also selected by means of parameters.
-
-Adding the support of Compressed (C) extension in NucleusRV Core would enable RISC-V to reach even more use-cases on the deeply embedded side. This way the SoC-Now generator’s scope will also expand so that now the parameter to include the C extension in the Core will become available. Henceforth increasing the value of the Generator and the Core standalone itself.
-The SoC-Now generator furthermore uses two Frameworks Caravan and Jigsaw, for connecting Buses and Devices respectively in any CHISEL Design/IP
-
-### Compressed (C) Extension:
-RISC-V ISA contains an extension for compressed instructions, which means instructions that can be executed using only half of the resources. The basic 32-bit instruction is compressed to support only 16-bit space. Henceforth reducing the resource consumption to half and increasing the throughput of core to double (means instead of 1 32-bit instruction, the core can now execute two 16-bit instructions at one time because only the instruction is being compressed, the core stays put to support the 32-bits). Not all instructions can be allowed to be compressed, but most instructions do get compressed but on certain conditions. The hardware of the core shall be designed in such a way that it can read if an instruction coming into the core from the instruction memory is either a full 32-bit instruction of two 16-bit compressed instructions and then perform their operations according to their desired specs defined and standardized by the RISC-V.
-
-**Mentors:** [Sajjad Ahmed](https://github.com/sajjadahmed677), [Usman Zain](https://github.com/usmnzain)
