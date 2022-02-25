@@ -10,6 +10,8 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 
 **Required Skills:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V.
 
+**Mentors:** [Sajjad Ahmed](https://github.com/sajjadahmed677), [Usman Zain](https://github.com/usmnzain)
+
 ## Overview: 
 ### NucleusRV Core:
 [NucleusRV](https://github.com/merledu/nucleusrv) is the RISC-V based Core that currently supports I and M extensions. It is used along with the SoC-Now SoC Generator that accepts parameters and generates an entire SoC comprising of a Core with selective extensions, devices which are selected via parameters and a Bus Interconnect that is used as the communication medium between the Core and the Devices, which is also selected by means of parameters.
@@ -20,8 +22,6 @@ The SoC-Now generator furthermore uses two Frameworks Caravan and Jigsaw, for co
 ### Compressed (C) Extension:
 RISC-V ISA contains an extension for compressed instructions, which means instructions that can be executed using only half of the resources. The basic 32-bit instruction is compressed to support only 16-bit space. Henceforth reducing the resource consumption to half and increasing the throughput of core to double (means instead of 1 32-bit instruction, the core can now execute two 16-bit instructions at one time because only the instruction is being compressed, the core stays put to support the 32-bits). Not all instructions can be allowed to be compressed, but most instructions do get compressed but on certain conditions. The hardware of the core shall be designed in such a way that it can read if an instruction coming into the core from the instruction memory is either a full 32-bit instruction of two 16-bit compressed instructions and then perform their operations according to their desired specs defined and standardized by the RISC-V.
 
-**Mentors:** [Sajjad Ahmed](https://github.com/sajjadahmed677), [Usman Zain](https://github.com/usmnzain)
-
 # Project 2 - Integrate CAN bus controller with Azadi-SoC
 
 **Difficulty:** Medium
@@ -29,6 +29,10 @@ RISC-V ISA contains an extension for compressed instructions, which means instru
 **Designation**: 175 hours
 
 **Required Skills:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
+
+**Mentors:** [Zeeshan Rafique](https://github.com/zeeshanrafique23), [Sajjad Ahmed](https://github.com/sajjadahmed677)
+
+**Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
 ## Overview:
 ### CAN
@@ -43,10 +47,6 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 * Student can use the available opensource IP of CAN bus controller. (if any)
 * Complete the testing of the interface and IP after integration.
 
-**Mentors:** [Zeeshan Rafique](https://github.com/zeeshanrafique23), [Sajjad Ahmed](https://github.com/sajjadahmed677)
-
-**Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
-
 # Project 3 - Add FuseSoC support at SoC level for Azadi-SoC and Rebase ibex core with latest commit
 
 **Difficulty:** Easy
@@ -54,6 +54,10 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 **Designation**: 175 hours
 
 **Required Skills:** SystemVerilog / Verilog, Verilator, YAML, Python.
+
+**Mentors:** [Zain Rizwan Khan](https://github.com/zainrizwankhan), [Zeeshan Rafique](https://github.com/zeeshanrafique23)
+
+**Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
 ## Overview:
 The Azadi-SoC is an opensource System on Chip which uses Ibex as a CPU. We have integrated a Floating Point Unit (FPU) with the older version of ibex which needs to be rebase with the latest commit. Also, the azadi-soc uses [FuseSoC](https://github.com/olofk/fusesoc) to manage file. The SoC supports FuseSoC on core/CPU level but need to be added at SoC level.
@@ -66,17 +70,15 @@ This project is intended to:
 [Azadi-SoC](https://github.com/merledu/azadi-new) is a low-end embedded class System on Chip. It integrates extended version of RISC-V based core. i.e. [lowrisc/ibex](https://www.github.com/lowrisc/ibex.git) and few peripherals using tilelink bus protocol. We want the support of CAN bus controller in our SoC as a Memory Map I/O (MMIO). 
 
 
-**Mentors:** [Zain Rizwan Khan](https://github.com/zainrizwankhan), [Zeeshan Rafique](https://github.com/zeeshanrafique23)
-
-**Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
-
 # Project 4 - OpenTCAM(SRAM-based TCAM Compiler)
 
 **Difficulty:** Hard
 
 **Designation**: 350 hours
 
-**Required Skills:** Python, EDA tools, Verilog.
+**Required Skills & Tools:** Python, Verilog, OpenRam Compiler, Verilator.
+
+**Mentors:** [Ali Ahmed](https://github.com/aliahmedphd), [Sajjad Ahmed](https://github.com/sajjadahmed677)
 
 ## Overview:
 [TCAM](https://etherealmind.com/basics-what-is-ternary-content-address-memory-tcam/)(ternary content addressable memory) is specialized memory used for high-speed IP lookup in routers. The term T(ternary) refers to the memory's ability to store data in 3 states 0, 1 and X, which makes it to be used in various applications.
@@ -94,13 +96,9 @@ The project is the first of its kind and is aimed to design an SRAM-based TCAM c
 ### Block Diagram:
 ![image](https://user-images.githubusercontent.com/36025181/155196863-663f51c0-8717-4125-89ef-7ec69d1b84b4.png)
 
-**Languages and Tools:** Python, Systemverilog, Verilator, OpenRam Compiler.
-
 **Outcomes:** The project outcomes are.
 1. Python based TCAM compiler which can generate Verilog RTL with different configurations of TCAM blocks + Synthesis scripts.
 2. A table mapping utility which accepts the TCAM table and outputs the sram data table.
-
-**Mentors:** [Ali Ahmed](https://github.com/aliahmedphd), [Sajjad Ahmed](https://github.com/sajjadahmed677)
 
 **Reference:**
 Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017) 
@@ -114,6 +112,8 @@ Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addre
 
 **Required Skills:** Python, EDA tools, Verilog.
 
+**Mentors:** [Auringzaib Sabir](https://github.com/AuringzaibSabir), [Ali Ahmed](https://github.com/aliahmedphd)
+
 ## Overview:
 Build a verification environment for SRAM-based TCAM IP to test the behavior of the design. The project includes
 1. Building a reference environment of a TCAM.
@@ -123,5 +123,3 @@ Build a verification environment for SRAM-based TCAM IP to test the behavior of 
 TCAM (ternary content-addressable memory) is a specialized type of high-speed memory that searches its entire contents in a single clock cycle. The term “ternary” refers to the memory's ability to store and query data using three different inputs: 0, 1 and X.
 
 **Outcome:** Build a python based verification environment for TCAM IP.
-
-**Mentors:** [Auringzaib Sabir](https://github.com/AuringzaibSabir), [Ali Ahmed](https://github.com/aliahmedphd)
