@@ -62,7 +62,7 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 
 **Designation**: 175 hours
 
-**Required Skills:** SystemVerilog / Verilog, Verilator, YAML, Python.
+**Required Skills:** SystemVerilog / Verilog, Verilator, YAML, Python, Git.
 
 **Mentors:** [Zain Rizwan Khan](https://github.com/zainrizwankhan), [Zeeshan Rafique](https://github.com/zeeshanrafique23)
 
