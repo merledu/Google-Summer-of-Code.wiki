@@ -92,6 +92,8 @@ This project is intended to:
 
 **Mentors:** [Ali Ahmed](https://github.com/aliahmedphd), [Sajjad Ahmed](https://github.com/sajjadahmed677)
 
+**Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
+
 ## Overview:
 [TCAM](https://etherealmind.com/basics-what-is-ternary-content-address-memory-tcam/)(ternary content addressable memory) is specialized memory used for high-speed IP lookup in routers. The term T(ternary) refers to the memory's ability to store data in 3 states 0, 1 and X, which makes it to be used in various applications.
 But the classical TCAM is really expensive, acquires a large area(16T cell) and has high power consumption and is not openly available. Unlike SRAM which is cheap, power efficient, requires less area(6T cell) and has mass production ratio.
@@ -125,6 +127,8 @@ Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addre
 **Required Skills:** Python, EDA tools, Verilog.
 
 **Mentors:** [Auringzaib Sabir](https://github.com/AuringzaibSabir), [Ali Ahmed](https://github.com/aliahmedphd)
+
+**Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
 
 ## Overview:
 Build a verification environment for SRAM-based TCAM IP to test the behavior of the design. The project includes
