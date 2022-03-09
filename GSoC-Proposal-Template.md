@@ -1,3 +1,4 @@
+We encourage contributors to use this proposal template for 
 # Suggested Proposal Template
 
 ## Introduction  
