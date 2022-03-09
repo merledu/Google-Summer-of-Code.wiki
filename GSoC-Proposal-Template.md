@@ -1,4 +1,4 @@
-We encourage contributors to use this proposal template for 
+We encourage contributors to use this proposal template for all projects, it will be easy for us to review proposals with the same format.
 # Suggested Proposal Template
 
 ## Introduction  
