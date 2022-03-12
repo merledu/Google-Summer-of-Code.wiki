@@ -39,7 +39,7 @@ RISC-V ISA contains an extension for compressed instructions, which means instru
 
 **Required Skills:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
 
-**Mentors:** [Zeeshan Rafique](https://github.com/zeeshanrafique23), [Sajjad Ahmed](https://github.com/sajjadahmed677)
+**Mentors:** [Zeeshan Rafique](https://github.com/zeeshanrafique23), [Dr. Roomi Naqvi](syed.naqvi@intel.com)
 
 **Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
