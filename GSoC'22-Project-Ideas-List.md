@@ -7,7 +7,7 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 
 **Difficulty:** Medium
 
-**Designation**: 175 hours
+**Designation**: 175 hours (medium)
 
 **Required Skills:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V.
 
@@ -35,7 +35,7 @@ RISC-V ISA contains an extension for compressed instructions, which means instru
 
 **Difficulty:** Medium
 
-**Designation**: 175 hours
+**Designation**: 175 hours (medium)
 
 **Required Skills:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
 
@@ -61,7 +61,7 @@ For further info, check this [doc](https://www.google.com/url?sa=t&rct=j&q=&esrc
 
 **Difficulty:** Easy
 
-**Designation**: 175 hours
+**Designation**: 175 hours (medium)
 
 **Required Skills:** SystemVerilog / Verilog, Verilator, YAML, Python, Git.
 
@@ -89,7 +89,7 @@ This project is intended to:
 
 **Difficulty:** Hard
 
-**Designation**: 350 hours
+**Designation**: 350 hours (large)
 
 **Required Skills & Tools:** Python, Verilog, OpenRam Compiler, Verilator.
 
@@ -125,7 +125,7 @@ Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addre
 
 **Difficulty:** Hard
 
-**Designation**: 175 hours
+**Designation**: 175 hours (medium)
 
 **Required Skills:** Python, EDA tools, Verilog.
 
