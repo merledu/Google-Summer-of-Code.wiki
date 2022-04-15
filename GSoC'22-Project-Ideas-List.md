@@ -1,7 +1,7 @@
 Welcome to the project ideas list for GSoC'22. You are allowed to choose any given project to work with us or you can suggest your own idea as well.
 
 We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merledu/summer-projects) to discuss ideas. 
-**Please us the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects.** 
+**Please use the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects and you can see the detailed timeline [here](https://developers.google.com/open-source/gsoc/timeline)**.
 
 # Project 1 - Integration of Compressed (C) extension in NucleusRV Core
 
