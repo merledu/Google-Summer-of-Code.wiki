@@ -7,7 +7,7 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 
 **Difficulty:** Medium
 
-**Designation**: 350 hours
+**Designation**: 175 hours
 
 **Required Skills:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V.
 
@@ -35,7 +35,7 @@ RISC-V ISA contains an extension for compressed instructions, which means instru
 
 **Difficulty:** Medium
 
-**Designation**: 350 hours
+**Designation**: 175 hours
 
 **Required Skills:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
 
