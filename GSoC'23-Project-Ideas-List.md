@@ -1,4 +1,4 @@
-Welcome to the project ideas list for GSoC'22. You are allowed to choose any given project to work with us or you can suggest your own idea as well.
+Welcome to the project ideas list for GSoC'23. You are allowed to choose any given project to work on with us or you can suggest your own idea as well.
 
 We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merledu/summer-projects) to discuss ideas. 
 **Please use the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects and you can see the detailed timeline [here](https://developers.google.com/open-source/gsoc/timeline)**.
@@ -19,7 +19,7 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 
 ## Overview: 
 ### NucleusRV Core:
-[NucleusRV](https://github.com/merledu/nucleusrv) is the RISC-V based Core that currently supports I and M extensions. It is used along with the SoC-Now SoC Generator that accepts parameters and generates an entire SoC comprising of a Core with selective extensions, devices that are selected via parameters, and a Bus Interconnect that is used as the communication medium between the Core and the Devices, which is also selected by means of parameters.
+[NucleusRV](https://github.com/merledu/nucleusrv) is the RISC-V-based Core that currently supports I and M extensions. It is used along with the SoC-Now SoC Generator that accepts parameters and generates an entire SoC comprising of a Core with selective extensions, devices that are selected via parameters, and a Bus Interconnect that is used as the communication medium between the Core and the Devices, which is also selected by means of parameters.
 
 Adding the support of Compressed (C) extension in NucleusRV Core would enable RISC-V to reach even more use cases on the deeply embedded side. This way the SoC-Now generator’s scope will also expand so that now the parameter to include the C extension in the Core will become available. Henceforth increasing the value of the Generator and the Core standalone itself.
 The SoC-Now generator furthermore uses two Frameworks Caravan and Jigsaw, for connecting Buses and Devices respectively in any CHISEL Design/IP
