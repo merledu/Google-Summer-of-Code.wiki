@@ -3,6 +3,11 @@ Welcome to the project ideas list for GSoC'23. You are allowed to choose any giv
 We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merledu/summer-projects) to discuss ideas. 
 **Please use the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects and you can see the detailed timeline [here](https://developers.google.com/open-source/gsoc/timeline)**.
 
+## Our ongoing projects
+1. [OpenTCAM](https://github.com/merledu/OpenTCAM): An open-source Ternary Content Addressable Memory (TCAM) compiler. 
+2. [NucleusRV](https://github.com/merledu/nucleusrv): A 32-bit 5 staged pipelined risc-v core designed in CHISEL. 
+3. [Azadi-SoC](https://github.com/merledu/azadi-soc):  Azadi (Freedom) is a 32-bit RISC-V CPU based System on Chip. 
+
 ## Projects will be announced soon
 <!--
 # Project 1 - Integration of Compressed (C) extension in NucleusRV Core
