@@ -8,33 +8,38 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 2. [NucleusRV](https://github.com/merledu/nucleusrv): A 32-bit 5 staged pipelined risc-v core designed in CHISEL. 
 3. [Azadi-SoC](https://github.com/merledu/azadi-soc):  Azadi (Freedom) is a 32-bit RISC-V CPU based System on Chip. 
 
-## Projects will be announced soon
-<!--
-# Project 1 - Integration of Compressed (C) extension in NucleusRV Core
+# Project 1 - OpenTCAM - SRAM-based TCAM compiler
 
-**Difficulty:** Medium
+**Difficulty:** Hard
 
-**Designation**: 175 hours (medium)
+**Designation**: 350 hours (large)
 
-**Required Skills:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V.
+**Required Skills & Tools:** Python, Verilog, OpenRam Compiler, Verilator.
 
-**Mentors:** [Sajjad Ahmed](https://github.com/sajjadahmed677), [Usman Zain](https://github.com/usmnzain)
+**Mentors:** [Ali Ahmed](https://github.com/aliahmedphd), [Sajjad Ahmed](https://github.com/sajjadahmed677)
 
-**Chat channel:** [Join gitter channel](https://gitter.im/merledu/nucleusrv)
+**Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
 
 ## Overview: 
-### NucleusRV Core:
-[NucleusRV](https://github.com/merledu/nucleusrv) is the RISC-V-based Core that currently supports I and M extensions. It is used along with the SoC-Now SoC Generator that accepts parameters and generates an entire SoC comprising of a Core with selective extensions, devices that are selected via parameters, and a Bus Interconnect that is used as the communication medium between the Core and the Devices, which is also selected by means of parameters.
+### OpenTCAM:
+[OpenTCAM](https://github.com/merledu/OpenTCAM) is an open-source Python framework that can be used to create the design (RTL) and layouts (GDS-II) of a customizable SRAM-based TCAM memory to use in FPGA and ASIC designs. Currently, the compilers are using SRAMs generated from OpenRAM Compiler, but the idea is to make a generalized compiler for any SRAM-based TCAM. The idea is to utilize 36KB BRAM blocks of FPGAs and OpenRAM generated 1Kb SRAM blocks (using sky130 nm PDKs) for ASIC to mimic any size of TCAM.
 
-Adding the support of Compressed (C) extension in NucleusRV Core would enable RISC-V to reach even more use cases on the deeply embedded side. This way the SoC-Now generator’s scope will also expand so that now the parameter to include the C extension in the Core will become available. Henceforth increasing the value of the Generator and the Core standalone itself.
-The SoC-Now generator furthermore uses two Frameworks Caravan and Jigsaw, for connecting Buses and Devices respectively in any CHISEL Design/IP
+The classical TCAM is really expensive, acquires a large area(16T cell) and has high power consumption, and is not openly available. Unlike SRAM which is cheap, power efficiency requires less area(6T cell) and has a mass production ratio.
 
-### Compressed (C) Extension:
-RISC-V ISA contains an extension for compressed instructions, which means instructions that can be executed using only half of the resources. The basic 32-bit instruction is compressed to support only 16-bit space. Henceforth reducing the resource consumption to half and increasing the throughput of the core to double (means instead of 1 32-bit instruction, the core can now execute two 16-bit instructions at one time because only the instruction is being compressed, the core stays put to support the 32-bits). Not all instructions can be allowed to be compressed, but most instructions do get compressed but on certain conditions. The hardware of the core shall be designed in such a way that it can read if an instruction coming into the core from the instruction memory is either a full 32-bit instruction of two 16-bit compressed instructions and then perform their operations according to their desired specs defined and standardized by the RISC-V.
+OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoC’22. Which has TCAM to SRAM table mapping facility, but RTL generation support is very limited. This project is all about adding a wide range of configurable RTL generation to the existing compiler.
+
+### Table Mapping:
+
+![image](https://user-images.githubusercontent.com/36025181/216569819-ddf41ee1-a3a2-4815-b2e7-08045e879ed0.png)
+![image](https://user-images.githubusercontent.com/36025181/216570745-fb185c94-c984-4bda-bf72-fef62e17b36f.png)
+
+### Block Diagram:
+![image](https://user-images.githubusercontent.com/36025181/216571295-d199ea7b-ed31-4a90-80a0-3e5e7a163b46.png)
 
 **Expected Outcomes:** 
-* Implement 23 instructions of RISC-V Compressed ISA in CHISEL.
-* Integrate implemented design with NucleusRV Core.
-* Pass all compliance tests for verification.
-* Document the project.
--->
+* Python-based TCAM compiler which can generate SystemVerilog RTL with different configurations of TCAM blocks for Single cycle search.
+* Support for pipelined TCAM structure for multicycle search operations.
+
+**Reference:** Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017)
+
+## More projects will be added soon
