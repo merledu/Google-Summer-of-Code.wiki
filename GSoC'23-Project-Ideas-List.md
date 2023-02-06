@@ -4,24 +4,46 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 **Please use the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects and you can see the detailed timeline [here](https://developers.google.com/open-source/gsoc/timeline)**.
 
 ## Our active projects
-1. [OpenTCAM](https://github.com/merledu/OpenTCAM): An open-source Ternary Content Addressable Memory (TCAM) compiler. 
-2. [NucleusRV](https://github.com/merledu/nucleusrv): A 32-bit 5 staged pipelined risc-v core designed in CHISEL. 
+1. [NucleusRV](https://github.com/merledu/nucleusrv): A 32-bit 5 staged pipelined RISC-V core designed in CHISEL. 
+2. [OpenTCAM](https://github.com/merledu/OpenTCAM): An open-source Ternary Content Addressable Memory (TCAM) compiler. 
 3. [Azadi-SoC](https://github.com/merledu/azadi-soc):  Azadi (Freedom) is a 32-bit RISC-V CPU based System on Chip. 
 
-# Project 1 - OpenTCAM - SRAM-based TCAM compiler
+
+# Project 1: L1 cache controller for Nucleus RV core
+
+**Difficulty:** Hard  
+
+**Designation:** 175 hours (medium)  
+
+**Required Skills:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V  
+
+**Mentors:** [Usman Zain](https://github.com/usmnzain)  
+
+**Chat channel:** [ Join gitter channel](https://gitter.im/merledu/nucleusrv)  
+
+## Overview: 
+
+[NucleusRV](https://github.com/merledu/nucleusrv) is the 5-stage pipelined RISC-V based Core that currently supports I, M, and C extensions and is written in Chisel language. It is used along with the SoC-Now SoC Generator that takes a few parameters as input and generates an entire SoC consisting of a Core with selective extensions, and devices according to the given input parameters.
+The goal of this project is to add caches to the NRV-tile. Currently, our system looks like this: 
+
+![image](https://user-images.githubusercontent.com/36025181/216917492-e205bfd7-36b0-4cbe-9bfb-2ab36ae33144.png)
+
+Instruction and Data Cache will replace the ICCM and DCCM respectively. The scope of this project includes developing a cache controller, making it parameterizable such that we can configure the cache size, block size, etc. 
+
+# Project 2 - OpenTCAM - SRAM-based TCAM compiler
 
 **Difficulty:** Hard
 
 **Designation**: 350 hours (large)
 
-**Required Skills & Tools:** Python, Verilog, OpenRam Compiler, Verilator.
+**Required Skills & Tools:** Python, Verilog, OpenRAM Compiler, Verilator.
 
 **Mentors:** [Ali Ahmed](https://github.com/aliahmedphd), [Sajjad Ahmed](https://github.com/sajjadahmed677)
 
 **Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
 
 ## Overview: 
-### OpenTCAM:
+
 [OpenTCAM](https://github.com/merledu/OpenTCAM) is an open-source Python framework that can be used to create the design (RTL) and layouts (GDS-II) of a customizable SRAM-based TCAM memory to use in FPGA and ASIC designs. Currently, the compilers are using SRAMs generated from OpenRAM Compiler, but the idea is to make a generalized compiler for any SRAM-based TCAM. The idea is to utilize 36KB BRAM blocks of FPGAs and OpenRAM generated 1Kb SRAM blocks (using sky130 nm PDKs) for ASIC to mimic any size of TCAM.
 
 The classical TCAM is really expensive, acquires a large area(16T cell) and has high power consumption, and is not openly available. Unlike SRAM which is cheap, power efficiency requires less area(6T cell) and has a mass production ratio.
@@ -42,4 +64,3 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoC�
 
 **Reference:** Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017)
 
-## More projects will be added soon
