@@ -9,7 +9,7 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 3. [Azadi-SoC](https://github.com/merledu/azadi-soc):  Azadi (Freedom) is a 32-bit RISC-V CPU based System on Chip. 
 
 
-# Project 1: L1 cache controller for Nucleus RV core
+# Project 1: L1 cache controller with Nucleus RV core
 
 **Difficulty:** Hard  
 
@@ -63,4 +63,24 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoC�
 * Support for pipelined TCAM structure for multicycle search operations.
 
 **Reference:** Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017)
+
+# Project 3: TileLink-Uncached Heavy implementation in Azadi-SoC
+
+**Difficulty:** Medium
+
+**Designation:** 175 hours (medium)
+
+**Required Skills:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
+
+**Mentors:** [Zeeshan Rafique](https://github.com/zeeshanrafique23)
+
+**Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
+
+## Overview: 
+
+[Azadi-SoC](https://github.com/merledu/azadi-new) is a low-end embedded class System on Chip. It integrates an extended version of RISC-V based core. i.e.[ lowrisc/ibex](https://www.github.com/lowrisc/ibex.git) and few peripherals using tilelink bus protocol. Currently, the SoC uses the TileLink - Uncached Lightweight (TL-UL) to make communication possible with peripherals and external memories.
+The purpose of this project is to upgrade the TL-UL to TL-UH (Uncached Heavyweight) which comes with additional features including burst messages, hint operation, and atomic operations.  
+
+TileLink is a chip-scale interconnect standard providing multiple masters with coherent memory-mapped access to memory and other slave devices. TileLink is designed for use in a System-on-Chip (SoC) to connect general-purpose multiprocessors, co-processors, accelerators, DMA
+engines, and simple or complex devices, using a fast scalable interconnect providing both low-latency and high-throughput transfers. The TileLink specification can be downloaded from [here](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwie2YeSgIH9AhUFLewKHSXLBVgQFnoECA4QAQ&url=https%3A%2F%2Fstatic.dev.sifive.com%2Fdocs%2Ftilelink%2Ftilelink-spec-1.7-draft.pdf&usg=AOvVaw0V_m9Ov7Lu1RmF23HzDt9V).
 
