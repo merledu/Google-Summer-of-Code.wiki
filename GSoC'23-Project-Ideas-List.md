@@ -72,7 +72,7 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoC‚Ä
 **Reference:** Ali Ahmed, Kyungbae Park. ‚ÄúResource-Efficient SRAM-Based Ternary Content Addressable Memory‚Äù, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017)
 
 
-# Project 3: TileLink-Uncached Heavy implementation in Azadi-SoC
+# Project 3: TileLink Uncached Heavyweight (TL-UH) implementation in Azadi-SoC
 
 **Difficulty:** Medium
 
@@ -86,7 +86,7 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoC‚Ä
 
 ## Overview: 
 
-[Azadi-SoC](https://github.com/merledu/azadi-new) is a low-end embedded class System on Chip. It integrates an extended version of RISC-V based core. i.e.[ lowrisc/ibex](https://www.github.com/lowrisc/ibex.git) and few peripherals using tilelink bus protocol. Currently, the SoC uses the TileLink - Uncached Lightweight (TL-UL) to make communication possible with peripherals and external memories.
+[Azadi-SoC](https://github.com/merledu/azadi-new) is a low-end embedded class System on Chip. It integrates an extended version of RISC-V based core. i.e.[ lowrisc/ibex](https://www.github.com/lowrisc/ibex.git) and few peripherals using tilelink bus protocol. Currently, the SoC uses the TileLink Uncached Lightweight (TL-UL) to make communication possible with peripherals and external memories.
 The purpose of this project is to upgrade the TL-UL to TL-UH (Uncached Heavyweight) which comes with additional features including burst messages, hint operation, and atomic operations.  
 
 TileLink is a chip-scale interconnect standard providing multiple masters with coherent memory-mapped access to memory and other slave devices. TileLink is designed for use in a System-on-Chip (SoC) to connect general-purpose multiprocessors, co-processors, accelerators, DMA
