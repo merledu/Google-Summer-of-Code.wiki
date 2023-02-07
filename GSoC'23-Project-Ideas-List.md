@@ -30,7 +30,13 @@ The goal of this project is to add caches to the NRV-tile. Currently, our system
 
 Instruction and Data Cache will replace the ICCM and DCCM respectively. The scope of this project includes developing a cache controller, making it parameterizable such that we can configure the cache size, block size, etc. 
 
-# Project 2 - OpenTCAM - SRAM-based TCAM compiler
+**Expected Outcomes:** 
+* Parameterized L1 cache controller, written in CHISEL
+* Integration of controller in NucleusRV core
+* Documentation of the work done
+
+
+# Project 2: OpenTCAM - SRAM-based TCAM compiler
 
 **Difficulty:** Hard
 
@@ -61,8 +67,10 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoC‚Ä
 **Expected Outcomes:** 
 * Python-based TCAM compiler which can generate SystemVerilog RTL with different configurations of TCAM blocks for Single cycle search.
 * Support for pipelined TCAM structure for multicycle search operations.
+* Documentation of the work done
 
 **Reference:** Ali Ahmed, Kyungbae Park. ‚ÄúResource-Efficient SRAM-Based Ternary Content Addressable Memory‚Äù, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017)
+
 
 # Project 3: TileLink-Uncached Heavy implementation in Azadi-SoC
 
@@ -70,7 +78,7 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoC‚Ä
 
 **Designation:** 175 hours (medium)
 
-**Required Skills:** SystemVerilog / Verilog, Verilator, Understanding of basic Bus protocol.
+**Required Skills:** SystemVerilog, Verilator, Understanding of basic Bus protocol.
 
 **Mentors:** [Zeeshan Rafique](https://github.com/zeeshanrafique23)
 
@@ -83,4 +91,35 @@ The purpose of this project is to upgrade the TL-UL to TL-UH (Uncached Heavyweig
 
 TileLink is a chip-scale interconnect standard providing multiple masters with coherent memory-mapped access to memory and other slave devices. TileLink is designed for use in a System-on-Chip (SoC) to connect general-purpose multiprocessors, co-processors, accelerators, DMA
 engines, and simple or complex devices, using a fast scalable interconnect providing both low-latency and high-throughput transfers. The TileLink specification can be downloaded from [here](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwie2YeSgIH9AhUFLewKHSXLBVgQFnoECA4QAQ&url=https%3A%2F%2Fstatic.dev.sifive.com%2Fdocs%2Ftilelink%2Ftilelink-spec-1.7-draft.pdf&usg=AOvVaw0V_m9Ov7Lu1RmF23HzDt9V).
+
+**Expected Outcomes:** 
+* Upgrade TL-UL to TL-UH for Azadi-SoC
+* Testing at the SoC level
+* Documentation of the work done
+
+
+# Project 4: Quad-SPI Flash Controller for Azadi-SoC
+
+**Difficulty:** Medium
+
+**Designation**: 175 hours (medium)
+
+**Required Skills & Tools:** SystemVerilog, SPI and QSPI protocol, Memory interfacing, Verilator.
+
+**Mentors:** [Sajjad Ahmed](https://github.com/sajjadahmed677)
+
+**Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
+
+## Overview:
+Flash memories are widely used as off-chip storage for embedded processors. For an embedded processor to interact with different flash memory devices requires a well-structured flash memory controller which can communicate with the flash memory of different vendors. 
+The project is aimed at designing a [quad-spi ](https://www.analog.com/en/analog-dialogue/articles/introduction-to-spi-interface.html)flash memory controller for Azadi SoC (a 32bit SoC based on RISC-V ISA). The controller should have flexible configuration support to target various flash devices e.g, [micron](https://www.micron.com/-/media/client/global/documents/products/data-sheet/nor-flash/serial-nor/n25q/n25q_128mb_3v_65nm.pdf), [spansion](https://www.infineon.com/dgdl/Infineon-S25FL512S_512_Mb_(64_MB)_3.0_V_SPI_Flash_Memory-DataSheet-v20_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ed046ae4b53) and [winbond](https://www.winbond.com/hq/support/documentation/levelOne.jsp?__locale=en&DocNo=DA00-W25Q256JV).
+
+## Block diagram:
+![image](https://user-images.githubusercontent.com/36025181/217295360-eccd00c3-79d9-493b-bc41-7062a7b18bd0.png)
+
+**Expected Outcomes:** 
+* Single and Quad SPI interface modes.
+* All Four operating modes (00, 01, 10, 11) of CPOL and CPHA.
+* Flexible configuration support for targeting different flash memories.
+* Documentation of the work done
 
