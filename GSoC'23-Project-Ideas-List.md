@@ -146,3 +146,5 @@ TCAM (ternary content-addressable memory) is a specialized type of high-speed me
 
 **Expected Outcome:** 
 * Build a python based verification environment for TCAM IP.
+* Introduce multiple test scenarios to test generated RTL 
+* Documentation of the work done
