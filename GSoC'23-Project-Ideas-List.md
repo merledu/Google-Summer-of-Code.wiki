@@ -17,7 +17,7 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 
 **Required Skills:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V  
 
-**Mentors:** [Usman Zain](uzuabedin@uit.edu)  
+**Mentors:** [Usman Zain](mailto:uzuabedin@uit.edu)  
 
 **Chat channel:** [ Join gitter channel](https://gitter.im/merledu/nucleusrv)  
 
@@ -44,7 +44,7 @@ Instruction and Data Cache will replace the ICCM and DCCM respectively. The scop
 
 **Required Skills & Tools:** Python, Verilog, OpenRAM Compiler, Verilator.
 
-**Mentors:** [Ali Ahmed](aahmed@uit.edu), [Sajjad Ahmed](sahmed@uit.edu)
+**Mentors:** [Ali Ahmed](mailto:aahmed@uit.edu), [Sajjad Ahmed](mailto:sahmed@uit.edu)
 
 **Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
 
@@ -80,7 +80,7 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoCâ€
 
 **Required Skills:** SystemVerilog, Verilator, Understanding of basic Bus protocol.
 
-**Mentors:** [Zeeshan Rafique](zrafique@uit.edu)
+**Mentors:** [Zeeshan Rafique](mailto:zrafique@uit.edu)
 
 **Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
 
@@ -106,7 +106,7 @@ engines, and simple or complex devices, using a fast scalable interconnect provi
 
 **Required Skills & Tools:** SystemVerilog, SPI and QSPI protocol, Memory interfacing, Verilator.
 
-**Mentors:** [Sajjad Ahmed](sahmed@uit.edu)
+**Mentors:** [Sajjad Ahmed](mailto:sahmed@uit.edu)
 
 **Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
 
@@ -132,7 +132,7 @@ The project is aimed at designing a [quad-spi ](https://www.analog.com/en/analog
 
 **Required Skills:** Python, EDA tools, Verilog.
 
-**Mentors:** [Auringzaib Sabir](asabir@uit.edu), [Ali Ahmed](aahmed@uit.edu)
+**Mentors:** [Auringzaib Sabir](mailto:asabir@uit.edu), [Ali Ahmed](mailto:aahmed@uit.edu)
 
 **Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
 
