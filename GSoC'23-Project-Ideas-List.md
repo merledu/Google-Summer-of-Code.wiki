@@ -123,3 +123,26 @@ The project is aimed at designing a [quad-spi ](https://www.analog.com/en/analog
 * Flexible configuration support for targeting different flash memories.
 * Documentation of the work done
 
+
+# Project 5 - Verification of SRAM-based TCAM IP
+
+**Difficulty:** Hard
+
+**Designation**: 175 hours (medium)
+
+**Required Skills:** Python, EDA tools, Verilog.
+
+**Mentors:** [Auringzaib Sabir](https://github.com/AuringzaibSabir), [Ali Ahmed](https://github.com/aliahmedphd)
+
+**Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
+
+## Overview:
+Build a verification environment for SRAM-based TCAM IP to test the behavior of the design. The project includes
+1. Building a reference environment of a TCAM.
+2. Comparator logic to compare the results from the reference model and the TCAM IP after a specific search query is stimulated to both the reference model and design under test.
+
+### TCAM
+TCAM (ternary content-addressable memory) is a specialized type of high-speed memory that searches its entire contents in a single clock cycle. The term “ternary” refers to the memory's ability to store and query data using three different inputs: 0, 1, and X.
+
+**Expected Outcome:** 
+* Build a python based verification environment for TCAM IP.
