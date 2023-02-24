@@ -1,6 +1,6 @@
 Welcome to the project ideas list for GSoC'23. You are allowed to choose any given project to work on with us or you can suggest your own idea as well.
 
-We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merledu/summer-projects) to discuss ideas. 
+We encourage you to join our [Gitter Chat Room (general)](https://matrix.to/#/#merledu_community:gitter.im) to discuss ideas. 
 **Please use the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects and you can see the detailed timeline [here](https://developers.google.com/open-source/gsoc/timeline)**.
 
 ## Our active projects
@@ -19,7 +19,7 @@ We encourage you to join our [Gitter Chat Room (general)](https://gitter.im/merl
 
 **Mentors:** [Usman Zain](mailto:uzuabedin@uit.edu)  
 
-**Chat channel:** [ Join gitter channel](https://gitter.im/merledu/nucleusrv)  
+**Chat channel:** [ Join NucleusRV gitter channel](https://matrix.to/#/#merledu_nucleusrv:gitter.im)  
 
 ## Overview: 
 
@@ -46,7 +46,7 @@ Instruction and Data Cache will replace the ICCM and DCCM respectively. The scop
 
 **Mentors:** [Ali Ahmed](mailto:aahmed@uit.edu), [Sajjad Ahmed](mailto:sahmed@uit.edu)
 
-**Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
+**Chat Channel:** [Join OpenTCAM Gitter Channel](https://matrix.to/#/#merledu_OpenTCAM:gitter.im)
 
 ## Overview: 
 
@@ -82,7 +82,7 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoCâ€
 
 **Mentors:** [Zeeshan Rafique](mailto:zrafique@uit.edu)
 
-**Chat channel:** [Join gitter channel](https://gitter.im/merledu/azadi-new)
+**Chat channel:** [Join Azadi-SoC gitter channel](https://matrix.to/#/#merledu_azadi-new:gitter.im)
 
 ## Overview: 
 
@@ -108,7 +108,7 @@ engines, and simple or complex devices, using a fast scalable interconnect provi
 
 **Mentors:** [Sajjad Ahmed](mailto:sahmed@uit.edu)
 
-**Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
+**Chat Channel:** [Join Azadi-SoC Gitter Channel](https://matrix.to/#/#merledu_azadi-new:gitter.im)
 
 ## Overview:
 Flash memories are widely used as off-chip storage for embedded processors. For an embedded processor to interact with different flash memory devices requires a well-structured flash memory controller which can communicate with the flash memory of different vendors. 
@@ -134,7 +134,7 @@ The project is aimed at designing a [quad-spi ](https://www.analog.com/en/analog
 
 **Mentors:** [Auringzaib Sabir](mailto:asabir@uit.edu), [Ali Ahmed](mailto:aahmed@uit.edu)
 
-**Chat Channel:** [Join Gitter Channel](https://gitter.im/merledu/OpenTCAM)
+**Chat Channel:** [Join OpenTCAM Gitter Channel](https://matrix.to/#/#merledu_OpenTCAM:gitter.im)
 
 ## Overview:
 Build a verification environment for SRAM-based TCAM IP to test the behavior of the design. The project includes
