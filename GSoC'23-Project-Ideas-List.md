@@ -17,7 +17,7 @@ We encourage you to join our [Gitter Chat Room (general)](https://matrix.to/#/#m
 
 **Required Skills:** CHISEL, Scala, RISC-V ISA, Compressed ISA of RISC-V  
 
-**Mentors:** [Usman Zain](mailto:uzuabedin@uit.edu)  
+**Mentors:** [Usman Zain](mailto:uzuabedin@uit.edu), [Hadir Khan](mailto:hadirkhan10@gmail.com)  
 
 **Chat channel:** [ Join NucleusRV gitter channel](https://matrix.to/#/#merledu_nucleusrv:gitter.im)  
 
