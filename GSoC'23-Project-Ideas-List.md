@@ -80,7 +80,7 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoCâ€
 
 **Required Skills:** SystemVerilog, Verilator, Understanding of basic Bus protocol.
 
-**Mentors:** [Zeeshan Rafique](mailto:zrafique@uit.edu)
+**Mentors:** [Zeeshan Rafique](mailto:zrafique@uit.edu), [Nameer Iqbal](mailto:niansari@students.uit.edu )
 
 **Chat channel:** [Join Azadi-SoC gitter channel](https://matrix.to/#/#merledu_azadi-new:gitter.im)
 
@@ -106,7 +106,7 @@ engines, and simple or complex devices, using a fast scalable interconnect provi
 
 **Required Skills & Tools:** SystemVerilog, SPI and QSPI protocol, Memory interfacing, Verilator.
 
-**Mentors:** [Sajjad Ahmed](mailto:sahmed@uit.edu)
+**Mentors:** [Sajjad Ahmed](mailto:sahmed@uit.edu), [Zeeshan Rafique](mailto:zrafique@uit.edu)
 
 **Chat Channel:** [Join Azadi-SoC Gitter Channel](https://matrix.to/#/#merledu_azadi-new:gitter.im)
 
