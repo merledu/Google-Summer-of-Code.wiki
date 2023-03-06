@@ -176,7 +176,7 @@ There are three major functional blocks of the design.
 ### Block Diagram:  
 ![image](https://user-images.githubusercontent.com/36025181/223064686-728790c9-cec0-46c8-9d68-c49b6dee2667.png)
 
-## Expected Outcome:  
+**Expected Outcomes:** 
 * Fully functional AES hardware accelerator that can perform efficient encryption and decryption operations.   
 * Should be capable of handling various key lengths and block sizes to meet the requirements of different applications.  
 * The design will be optimized for high performance, low latency, and low power consumption.
