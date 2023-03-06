@@ -158,12 +158,12 @@ TCAM (ternary content-addressable memory) is a specialized type of high-speed me
 
 **Required Skills:** Python, EDA tools, Verilog.
 
-**Mentors:** [Ali Ahmed](mailto:aahmed@uit.edu)
+**Mentors:** [Ali Ahmed](mailto:aahmed@uit.edu), [Nouman Naseer](mailto:noumanengineer90@gmail.com)
 
 **Chat Channel:** [Gitter Chat Room (general)](https://matrix.to/#/#merledu_community:gitter.im)
 
 ## Overview:
-The purpose of this project is to design a hardware accelerator for the AES encryption algorithm, which will improve the processing speed and efficiency of cryptographic operations in embedded systems. The accelerator will be designed using Verilog HDL and implemented on an FPGA/ASIC technologies.
+The purpose of this project is to design a hardware accelerator for the AES encryption algorithm, which will improve the processing speed and efficiency of cryptographic operations in embedded systems. The accelerator will be designed using Verilog HDL and implemented on FPGA/ASIC technologies.
 
 ## Design Overview:  
 There are three major functional blocks of the design.
