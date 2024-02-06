@@ -86,3 +86,26 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoCâ€
 * GDS of various TCAM configurations discussed during the project.
 * Statistical results of various design iterations for comparative study of optimized TCAM configuration.
 * Documentation for complete project.
+
+# Project 4: Baby Kyber Accelerator
+
+**Difficulty:** Hard
+
+**Designation**: 350 hours (large)
+
+**Required Skills:** CHISEL HDL, Post Quantum Computing (PQC), Algebra
+
+**Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu), [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu)
+
+**Chat Channel:** [Join Baby Kyber Accelerator Gitter Channel](https://matrix.to/#/#merledu_baby_kyber_accelerator:matrix.org)
+
+## Overview:
+
+[Baby Kyber](https://cryptopedia.dev/posts/kyber/), a simplified version of the Kyber encryption system, employs polynomial arithmetic with specific moduli for computational efficiency. Key generation involves creating private keys with small polynomials and public keys with random polynomials. Moreover, encryption transforms binary messages into polynomials, scales them, and encrypts them using the public key, while decryption reverses this process to recover the original message, leveraging the hardness of the module-learning-with-errors (MLWE) problem for security.
+
+**The Baby Kyber Accelerator** project aims to develop a dedicated hardware accelerator accelerating Baby Kyber Encryption operations on hardware level. It will efficiently implement the Baby Kyber key exchange algorithm while integrating random number generation. Additionally, it will be integrated with an existing matrix multiplication accelerator to enhance computational power. This initiative seeks to produce a robust cryptographic solution customized for the Azaadi SOC, prioritizing security and efficiency.
+
+**Expected Outcomes:** 
+* A dedicated CHISEL-based hardware accelerator with Generic Interfaces, specifically tailored for the Baby Kyber key exchange algorithm.
+* Workable prototype attached with [SoC-Now](https://github.com/mereldu/SoC-Now) and [Azadi SoC](https://github.com/merledu/azadi-soc)
+* Complete documentation of the project.
