@@ -28,7 +28,7 @@ The project is aimed at designing a [quad-spi ](https://www.analog.com/en/analog
 * Flexible configuration support for targeting different flash memories.
 * Documentation of the work done
 
-# Project 2: OpenTCAM - SRAM-based TCAM compiler
+# Project 2: OpenTCAM - SRAM-based TCAM compiler (phase-2)
 
 **Difficulty:** Hard
 
