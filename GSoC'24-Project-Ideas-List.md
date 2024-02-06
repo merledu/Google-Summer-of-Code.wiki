@@ -63,7 +63,7 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoC�
 
 **Reference:** Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017)
 
-# Project 2: ASIC Design of OpenTCAM Generated IPs using OpenLane and GF180/SKY130
+# Project 3: ASIC Design of OpenTCAM Generated IPs using OpenLane and GF180/SKY130
 
 **Difficulty:** Medium
 
