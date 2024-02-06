@@ -27,3 +27,62 @@ The project is aimed at designing a [quad-spi ](https://www.analog.com/en/analog
 * All Four operating modes (00, 01, 10, 11) of CPOL and CPHA.
 * Flexible configuration support for targeting different flash memories.
 * Documentation of the work done
+
+# Project 2: OpenTCAM - SRAM-based TCAM compiler
+
+**Difficulty:** Hard
+
+**Designation**: 350 hours (large)
+
+**Required Skills & Tools:** Python, Verilog, OpenRAM Compiler, Verilator.
+
+**Mentors:** [Ali Ahmed](mailto:aahmed@uit.edu), [Sajjad Ahmed](mailto:sahmed@uit.edu)
+
+**Chat Channel:** [Join OpenTCAM Gitter Channel](https://matrix.to/#/#merledu_OpenTCAM:gitter.im)
+
+## Overview: 
+
+[OpenTCAM](https://github.com/merledu/OpenTCAM) is an open-source Python framework that can be used to create the design (RTL) and layouts (GDS-II) of a customizable SRAM-based TCAM memory to use in FPGA and ASIC designs. Currently, the compilers are using SRAMs generated from OpenRAM Compiler, but the idea is to make a generalized compiler for any SRAM-based TCAM. The idea is to utilize 36KB BRAM blocks of FPGAs and OpenRAM generated 1Kb SRAM blocks (using sky130 nm PDKs) for ASIC to mimic any size of TCAM.
+
+The classical TCAM is really expensive, acquires a large area(16T cell) and has high power consumption, and is not openly available. Unlike SRAM which is cheap, power efficiency requires less area(6T cell) and has a mass production ratio.
+
+OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoC’22. Which has TCAM to SRAM table mapping facility, but RTL generation support is very limited. This project is all about adding a wide range of configurable RTL generation to the existing compiler.
+
+### Table Mapping:
+
+![image](https://user-images.githubusercontent.com/36025181/216569819-ddf41ee1-a3a2-4815-b2e7-08045e879ed0.png)
+![image](https://user-images.githubusercontent.com/36025181/216570745-fb185c94-c984-4bda-bf72-fef62e17b36f.png)
+
+### Block Diagram:
+![image](https://user-images.githubusercontent.com/36025181/216571295-d199ea7b-ed31-4a90-80a0-3e5e7a163b46.png)
+
+**Expected Outcomes:** 
+* Python-based TCAM compiler which can generate SystemVerilog RTL with different configurations of TCAM blocks for Single cycle search.
+* Support for pipelined TCAM structure for multicycle search operations.
+* Documentation of the work done
+
+**Reference:** Ali Ahmed, Kyungbae Park. “Resource-Efficient SRAM-Based Ternary Content Addressable Memory”, IEEE Transactions on Very Large Scale Integration (VLSI) Systems ( Volume: 25, Issue: 4, April 2017)
+
+# Project 2: ASIC Design of OpenTCAM Generated IPs using OpenLane and GF180/SKY130
+
+**Difficulty:** Medium
+
+**Designation**: 175 hours (medium)
+
+**Preferred Skills:** Understanding of Digital VLSI Designs using OpenLane (Synthesis, Floorplan, Place and Route)
+**Tools:** OpenLane, OpenTCAM
+**PDKs:** GF180, SKY130
+
+**Mentors:** [Ali Ahmed](mailto:aahmed@uit.edu), [Sajjad Ahmed](mailto:sahmed@uit.edu)
+
+**Chat Channel:** [Join OpenTCAM Gitter Channel](https://matrix.to/#/#merledu_OpenTCAM:gitter.im)
+
+## Overview:
+
+[OpenTCAM](https://github.com/merledu/OpenTCAM) is an open source python based compiler which generates SRAM based TCAM IPs using open source SRAM blocks ([OpenRAM](https://openram.org/)). This project is about generating layouts/GDS of IPs generated with OpenTCAM optimized for Power, Performance and Area.The projects focuses on using not only SRAM IPs for TCAM layout but to also experiment the wide range of TCAM configurations based on flip flop based memories which would provide the results for maximum utilization of SRAM for TCAM emulation.
+
+**Expected Outcomes:** 
+* Framework for generating optimized GDS of TCAM IPs using [OpenLane](https://github.com/The-OpenROAD-Project/OpenLane).
+* GDS of various TCAM configurations discussed during the project.
+* Statistical results of various design iterations for comparative study of optimized TCAM configuration.
+* Documentation for complete project.
