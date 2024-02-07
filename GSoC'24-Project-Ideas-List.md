@@ -120,7 +120,7 @@ OpenTCAM RTL-Gen is the extension of a broader TCAM compiler developed in GSoCâ€
 
 **Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu), [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu)
 
-**Chat Channel:** [Join Baby Kyber Accelerator Gitter Channel](https://matrix.to/#/#merledu_baby_kyber_accelerator:matrix.org)
+**Chat Channel:** [Join Oxygen Simulator Gitter Channel](https://matrix.to/#/#merledu_oxygen_simulator:matrix.org)
 
 ## Overview:
 
