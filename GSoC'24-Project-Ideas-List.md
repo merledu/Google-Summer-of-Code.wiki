@@ -132,3 +132,31 @@ The project aims to introduce a [Spike](https://github.com/riscv-software-src/ri
 * Provide features for easy debugging and analysis of programs running on the Spike ISS backend.
 * Ensure compatibility with various RISC-V extensions supported by Spike ISS.
 * Complete documentation of the project.
+
+
+# Project 6: Vaquita Vector Coprocessor
+
+**Difficulty:** Hard
+
+**Designation**: 350 hours (large)
+
+**Required Skills:** RISC-V ISA, Chisel, Computer Architecture, Vector Processing, RISC-V Vector Extension Fundamentals
+
+**Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu), [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu)
+
+**Chat Channel:** [Join NucleusRV Gitter Channel](https://gitter.im/merledu/nucleusrv?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+## Overview:
+
+This project aims to expand the capabilities of [NucleusRV](https://github.com/merledu/nucleusrv) Core by attaching the [RISC-V Vector Extension (RVV v1.0)](https://github.com/riscv/riscv-v-spec/releases/tag/v1.0) in form of a coprocessor. This initiative will concentrate on the early-stage development of the basic functionalities of RISC-V vector extension, specifically targeting the implementation of 
+1. Configuration Setting Instructions.
+2. Vector Arithmetic Instructions.
+3. Vector Unit Stride Load/Store Operations with an emphasis on lmul=1 and lmul > 1.
+
+Selected candidate will be expected to collaborate closely with the project maintainers, to finalize the coprocessor's design and architecture, followed by the development and integration of RTL designs tailored to these specifications. The integration of Vaquita Coprocessor with NucleusRV is expected to provide seamless operation within the NucleusRV ecosystem and improve performance for vector-intensive computations.
+
+**Expected Outcomes:**
+* Develop a Architectural Plan for Vector implementation in a Coprocessor, focusing on initial support for essential vector operations.
+* RTL implementation for coprocessor with NucleusRV compatible attachable interfaces and shall specifically address configuration settings, vector arithmetic, and unit stride load/store instructions supporting lmul=1 and lmul > 1.
+* Complete documentation of the project.
+
