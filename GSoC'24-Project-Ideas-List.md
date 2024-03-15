@@ -160,3 +160,23 @@ Selected candidate will be expected to collaborate closely with the project main
 * RTL implementation for coprocessor with NucleusRV compatible attachable interfaces and shall specifically address configuration settings, vector arithmetic, and unit stride load/store instructions supporting lmul=1 and lmul > 1.
 * Complete documentation of the project.
 
+
+# Project 7: Automated Hardware Design and Compiler Generation using MLIR and CIRCT
+
+**Difficulty:** Hard
+
+**Designation**: 350 hours (large)
+
+**Required Skills:** Compiler design, LLVM (MLIR), CIRCT
+
+**Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu), [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu)
+
+**Chat Channel:** [Join Merledu LLVM MLIR Gitter Channel](https://matrix.to/#/#merledu_llvm_mlir:matrix.org)
+
+## Overview:
+
+Every new hardware that is designed requires its own compiler to be created. Creating a compiler is a time-intensive task on top of hardware design. Compiler technologies have made great strides with the advent of MLIR and CIRCT. The goal of this project is to automate hardware design along with building its compiler by targeting the multi-level compiling capabilities of [MLIR](https://github.com/llvm/llvm-project) (Multi-Level Intermediate Representation) and [CIRCT](https://github.com/llvm/circt).
+
+**Expected Outcomes:**
+* Compiler generation using MLIR and CIRCT
+* Documentation and demonstration of the automated workflow
