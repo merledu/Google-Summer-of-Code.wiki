@@ -203,4 +203,29 @@ This project aims to attach the Magma-Si generated accelerators with the [SoC-No
 * SoC-Now compatible generic interfaces working with Magma-Si.
 * SoC being generated from SoC-Now with Magma-Si Accelerator attached with it.
 * SoC + GeMM Accelerator shall be emulating successfully on FPGA.
-* Complete documentation of the project. 
+* Complete documentation of the project.
+
+# Project 9: Dynamic Implementation of Magma-Si Components
+
+**Difficulty:** Hard
+
+**Designation**: 350 hours (large)
+
+**Required Skills:** CHISEL HDL, Computer Architecture, Generic Matrix Multiplication (GeMM), Accelerators, System-on-Chip, SIGMA Architecture
+
+**Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu), [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu)
+
+**Chat Channel:** [Join Magma-Si Gitter Channel](https://matrix.to/#/#merledu_magmasi:matrix.org)
+
+## Overview:
+[Magma-Si](https://github.com/merledu/magma-si) (Matrix Accelerator Generator for GeMM Operations based on SIGMA Architecture) is an GeMM Accelerator Generator designed in CHISEL HDL. It is based on [SIGMA Architecture](https://github.com/georgia-tech-synergy-lab/SIGMA) which makes the Magma-Si generated GeMM Accelerator comparatively faster than the traditional systolic array based GeMM Accelerators.
+
+This project aims to implement the components of Magma-Si such as Forward Adder Network (FAN) and Benes Distribution Network, to make it able to generate accelerators with a wider range of matrix multiplication capability in terms of number of rows and columns. Currently, Magma-Si supports accelerator generation for matrices having a maximum number of rows being 2 and columns also being 2, In order to make this number go up, there is a need to introduce more dynamicity in the Networks. 
+
+The applicant shall go through the [SIGMA Architecture](https://github.com/georgia-tech-synergy-lab/SIGMA) in depth to better undertand the underlying algorithm behind the Benes and FAN Networks, so that they can be implemented with dynamic nature.
+
+**Expected Outcomes:**
+* Accelerators being generated with max of 1024 rows and 1024 columns.
+* Benes and FAN being dynamic that for each given parameter (no. of rows and cols) the component shall re-use its components and generate the correct hardware following the algorithm
+* Verification testbenches (randomized via Cocotb)
+* Complete documentation of the project.
