@@ -180,3 +180,27 @@ Every new hardware that is designed requires its own compiler to be created. Cre
 **Expected Outcomes:**
 * Compiler generation using MLIR and CIRCT
 * Documentation and demonstration of the automated workflow
+
+
+# Project 8: Attach Magma-Si with SoC-Now
+
+**Difficulty:** Medium
+
+**Designation**: 175 hours (medium)
+
+**Required Skills:** CHISEL HDL, Computer Architecture, Generic Matrix Multiplication (GeMM), Accelerators, System-on-Chip
+
+**Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu), [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu)
+
+**Chat Channel:** [Join Magma-Si Gitter Channel](https://matrix.to/#/#merledu_magmasi:matrix.org)
+
+## Overview:
+[Magma-Si](https://github.com/merledu/magma-si) (Matrix Accelerator Generator for GeMM Operations based on SIGMA Architecture) is an GeMM Accelerator Generator designed in CHISEL HDL. It is based on [SIGMA Architecture](https://github.com/georgia-tech-synergy-lab/SIGMA) which makes the Magma-Si generated GeMM Accelerator comparatively faster than the traditional systolic array based GeMM Accelerators.
+
+This project aims to attach the Magma-Si generated accelerators with the [SoC-Now](https://github.com/merledu/SoC-Now-Generator) Framework, So that SoCs can be generated with SoC-Now with the capability of multiplying matrices more efficiently via Magma-Si generated GeMM Accelerators.
+
+**Expected Outcomes:**
+* SoC-Now compatible generic interfaces working with Magma-Si.
+* SoC being generated from SoC-Now with Magma-Si Accelerator attached with it.
+* SoC + GeMM Accelerator shall be emulating successfully on FPGA.
+* Complete documentation of the project. 
