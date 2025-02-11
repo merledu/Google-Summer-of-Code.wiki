@@ -5,9 +5,9 @@ We encourage you to join our [Gitter Chat Room (general)](https://matrix.to/#/#m
 
 # Project 01: Integrating TCAM IP into Chipyard via MMIO and RoCC Interfaces
 
-**Difficulty:** Medium/Hard
+**Difficulty:** Hard
 
-**Designation**: 175 hours (medium) / 50 hours (large)
+**Designation**: 350 hours (large)
 
 **Required Skills & Tools:** CHISEL, Verilog, C/C++.
 
