@@ -119,7 +119,7 @@ AEGIS is an AI-driven framework designed to automate the generation of optimized
 
 **Required Skills & Tools:** UVM, SystemVerilog, Python, NLP, Machine Learning, Formal Verification, SMT Solvers, Hardware Verification, Behavioral Modeling.
 
-**Mentors:** [Talha Ahmed](tahmed@alumni.uit.edu)
+**Mentors:** [Talha Ahmed](mailto:tahmed@alumni.uit.edu)
 
 **Chat Channel:** posting soon
 
