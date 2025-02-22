@@ -145,3 +145,67 @@ AURUM is an AI-driven framework that automates the generation of high-accuracy g
 * Behavioral cloning for learning specification-to-code mappings
 * Formal verification and self-validation using SMT solvers
 * Integration with UVM-based verification environments
+
+# Project 05: General Test Bench for RISC-V CPUs Using PYUVM
+
+**Difficulty:** Medium
+
+**Designation**: 350 hours (large)
+
+**Required Skills & Tools:** UVM, SystemVerilog, Python, Formal Verification, Hardware Verification, Behavioral Modeling.
+
+**Mentors:** [Zeeshan Rafique](mailto:zrafique.uit.edu)
+
+**Chat Channel:** posting soon
+
+## Overview
+With the increasing adoption of RISC-V as an open-source Instruction Set Architecture (ISA), there is a growing need for effective and reusable verification methodologies. This project aims to develop a general test bench for RISC-V CPUs using pyuvm, a Python-based Universal Verification Methodology (UVM) framework. The goal is to create a structured, reusable, and automated verification environment that facilitates CPU validation, functional correctness, and compliance testing.
+
+### Benefits to the Community
+* Unified Verification Framework : Provides a consistent and reusable test environment across different RISC-V CPU implementations.
+* Accessibility: Uses Python and pyuvm, making UVM-based verification more accessible to a broader audience.
+* Automation: Supports automated test execution and result analysis, reducing the manual effort in CPU verification.
+* Compliance and Debugging: Ensures conformance with the RISC-V specification and aids in debugging CPU designs.
+
+## Methodology
+**Test Bench Architecture:**
+* Modular design with transaction-level modeling.
+* Sequence generation for instruction execution.
+* Coverage collection and analysis.
+* Integration with RISC-V Simulators:
+* Support for Verilator and Spike.
+* Automated simulation result analysis.
+
+**Test Suite Development:**
+* Basic functional tests (ALU, control flow, memory access, etc.).
+* Compliance tests for RISC-V ISA validation.
+* Directed and random instruction sequences for robustness.
+
+**Automation and Reporting:**
+* Python-based scripting for test execution.
+* Logging and result visualization.
+
+## Expected Outcomes
+* A generic test bench framework for RISC-V CPUs using pyuvm.
+* A set of reusable test cases covering core CPU functionalities.
+* Integration with open-source RISC-V simulators (e.g., Verilator, Spike).
+* Scripts for automated testing and reporting.
+* Documentation on usage and extension.
+
+### Skills Required to standout:
+* Familiarity with RISC-V architecture and CPU design.
+* Experience with Python-based verification frameworks.
+* Knowledge of UVM and hardware simulation tools.
+* Understanding of Verilator, Spike, or other RISC-V simulators (preferred).
+
+** Future Enhancements:**
+* Extend coverage to advanced RISC-V features (e.g., vector extensions, privileged mode testing).
+* Integrate with formal verification tools.
+* Support multi-core RISC-V CPU verification.
+
+### References:
+* [PYUVM Documentation](https://github.com/pyuvm/pyuvm) 
+* [Cocotb](https://github.com/cocotb/cocotb) 
+* [RISC-V Specifications](https://riscv.org/specifications/)  
+* [RISC-V Spike Simulator](https://github.com/riscv-software-src/riscv-isa-sim)  
+* [Verilator](https://www.veripool.org/wiki/verilator)  
