@@ -192,13 +192,13 @@ With the increasing adoption of RISC-V as an open-source Instruction Set Archite
 * Scripts for automated testing and reporting.
 * Documentation on usage and extension.
 
-### Skills Required to standout:
+**Skills Required to standout:**
 * Familiarity with RISC-V architecture and CPU design.
 * Experience with Python-based verification frameworks.
 * Knowledge of UVM and hardware simulation tools.
 * Understanding of Verilator, Spike, or other RISC-V simulators (preferred).
 
-** Future Enhancements:**
+**Future Enhancements:**
 * Extend coverage to advanced RISC-V features (e.g., vector extensions, privileged mode testing).
 * Integrate with formal verification tools.
 * Support multi-core RISC-V CPU verification.
