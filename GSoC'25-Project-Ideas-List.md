@@ -152,7 +152,7 @@ AURUM is an AI-driven framework that automates the generation of high-accuracy g
 
 **Designation**: 350 hours (large)
 
-**Required Skills & Tools:** UVM, SystemVerilog, Python, Formal Verification, Hardware Verification, Behavioral Modeling.
+**Required Skills & Tools:** UVM, SystemVerilog, Python, Functional Verification, Hardware Verification, Behavioral Modeling.
 
 **Mentors:** [Zeeshan Rafique](mailto:zrafique.uit.edu)
 
@@ -196,6 +196,7 @@ With the increasing adoption of RISC-V as an open-source Instruction Set Archite
 * Familiarity with RISC-V architecture and CPU design.
 * Experience with Python-based verification frameworks.
 * Knowledge of UVM and hardware simulation tools.
+* Basic understanding of Formal verification.
 * Understanding of Verilator, Spike, or other RISC-V simulators (preferred).
 
 **Future Enhancements:**
