@@ -11,7 +11,7 @@ We encourage you to join our [Gitter Chat Room (general)](https://matrix.to/#/#m
 
 **Required Skills & Tools:** CHISEL, Verilog, C/C++.
 
-**Mentors:** [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu), [Dr. Ali Ahmed](mailto:aahmed@uitu.edu.pk)
+**Mentors:** [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu), [Dr. Ali Ahmed](mailto:aahmed@uitu.edu.pk), [Sajjad Ahmed](mailto:sahmed@uit.edu)
 
 **Chat Channel:** posting soon
 
