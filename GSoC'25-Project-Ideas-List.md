@@ -156,7 +156,7 @@ AURUM is an AI-driven framework that automates the generation of high-accuracy g
 
 **Mentors:** [Zeeshan Rafique](mailto:zrafique.uit.edu)
 
-**Chat Channel:** posting soon
+**Chat Channel:** [Gitter Channel](https://app.gitter.im/#/room/#cocorvtb:gitter.im)
 
 ## Overview
 With the increasing adoption of RISC-V as an open-source Instruction Set Architecture (ISA), there is a growing need for effective and reusable verification methodologies. This project aims to develop a general test bench for RISC-V CPUs using pyuvm, a Python-based Universal Verification Methodology (UVM) framework. The goal is to create a structured, reusable, and automated verification environment that facilitates CPU validation, functional correctness, and compliance testing.
