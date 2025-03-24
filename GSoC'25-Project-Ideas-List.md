@@ -1,6 +1,6 @@
 Welcome to the project ideas list for GSoC'25. You are allowed to choose any given project to work on with us or you can suggest your own idea as well.
 
-We encourage you to join our [Discord Server (gsoc-2025)](https://discord.gg/xhsbjGeU) to discuss ideas. Please use the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects and you can see the detailed timeline [here](https://developers.google.com/open-source/gsoc/timeline).
+We encourage you to join our [Discord Server (gsoc-2025)](https://discord.gg/2aBH5gWt) to discuss ideas. Please use the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects and you can see the detailed timeline [here](https://developers.google.com/open-source/gsoc/timeline).
 
 
 # Project 01: Integrating TCAM IP into Chipyard via MMIO and RoCC Interfaces
@@ -13,7 +13,7 @@ We encourage you to join our [Discord Server (gsoc-2025)](https://discord.gg/xhs
 
 **Mentors:** [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu), [Dr. Ali Ahmed](mailto:aahmed@uitu.edu.pk), [Sajjad Ahmed](mailto:sahmed@uit.edu)
 
-**Chat Channel:** [Discord Channel](https://discord.gg/cEvtxQnE)
+**Chat Channel:** [Discord Channel](https://discord.gg/aFpfc6fJ)
 
 ## Overview:
 This project aims to integrate a Ternary Content Addressable Memory (TCAM) IP with our forked version of Chipyard as both a Memory-Mapped I/O (MMIO) peripheral and a RoCC (Rocket Custom Coprocessor) accelerator. The TCAM is a high-speed search memory that enables efficient lookup operations, making it useful for applications such as networking, security, and database acceleration.
@@ -50,7 +50,7 @@ The key objectives of this project are:
 
 **Mentors:** [Dr. Farhan Ahmed Karim](mailto:faahmed@uitu.edu.pk)
 
-**Chat Channel:** [Discord Channel](https://discord.gg/Hpk7FrsX)
+**Chat Channel:** [Discord Channel](https://discord.gg/q6xhdE4Q)
 
 ## Overview:
 A.U.T.O.V.A.R. is an AI-powered framework designed to automate the modification of UVM components (drivers, monitors, scoreboards, sequences) based on evolving DUT specifications. By leveraging NLP and ML, the system extracts key parameters from DUT documentation and updates verification environments accordingly. Reinforcement learning ensures that the generated UVM components are validated against regression tests and optimized for coverage. This project aims to minimize manual effort, reduce human error, and accelerate the verification cycle in hardware design.
@@ -85,7 +85,7 @@ A.U.T.O.V.A.R. is an AI-powered framework designed to automate the modification 
 
 **Mentors:** [Dr. Farhan Ahmed Karim](mailto:faahmed@uitu.edu.pk), [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu)
 
-**Chat Channel:** [Discord Channel](https://discord.gg/nqBzq6Mk)
+**Chat Channel:** [Discord Channel](https://discord.gg/bF6DfM39)
 
 ## Overview
 AEGIS is an AI-driven framework designed to automate the generation of optimized test cases for hardware verification. Using NLP, the system extracts key features from DUT specifications and synthesizes test scenarios targeting corner cases, protocol compliance, and functional coverage. Reinforcement learning helps prioritize high-impact tests to maximize verification efficiency. The generated test cases are integrated into UVM environments with automated sequences, scoreboard checks, and assertions.
@@ -121,7 +121,7 @@ AEGIS is an AI-driven framework designed to automate the generation of optimized
 
 **Mentors:** [Talha Ahmed](mailto:tahmed@alumni.uit.edu)
 
-**Chat Channel:** [Discord Channel](https://discord.gg/9SR4DBu2)
+**Chat Channel:** [Discord Channel](https://discord.gg/NCadAkBy)
 
 ## Overview
 AURUM is an AI-driven framework that automates the generation of high-accuracy golden/reference models from DUT specifications. Using NLP, the system extracts functional requirements, protocols, and constraints to generate executable golden models. AI-based behavioral cloning ensures high-fidelity mapping from specifications to code, while self-validation techniques, including formal verification and adaptive learning, ensure correctness. This approach reduces manual model development efforts, minimizes human error, and accelerates verification cycles.
