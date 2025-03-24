@@ -154,7 +154,7 @@ AURUM is an AI-driven framework that automates the generation of high-accuracy g
 
 **Required Skills & Tools:** UVM, SystemVerilog, Python, Functional Verification, Hardware Verification, Behavioral Modeling.
 
-**Mentors:** [Zeeshan Rafique](mailto:zrafique.uit.edu)
+**Mentors:** [Zeeshan Rafique](mailto:zrafique.uit.edu), [Usman Zain](mailto:uszain@gmail.com), [Auringzaib Sabir](mailto:auringzaibsabir11@gmail.com )
 
 **Chat Channel:** [Discord Channel](https://discord.gg/XPHe8urMz8)
 
