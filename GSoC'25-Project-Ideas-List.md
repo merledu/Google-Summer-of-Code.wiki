@@ -210,3 +210,49 @@ With the increasing adoption of RISC-V as an open-source Instruction Set Archite
 * [RISC-V Specifications](https://riscv.org/specifications/)  
 * [RISC-V Spike Simulator](https://github.com/riscv-software-src/riscv-isa-sim)  
 * [Verilator](https://www.veripool.org/wiki/verilator)  
+
+# Project 06: Running Secure and Vectorized Applications on SoC-Now
+
+**Difficulty:** Medium-Hard
+
+**Designation:** 350 hours (large)
+
+**Required Skills:** CHISEL, Verilog, RISC-V, C/C++, Python
+
+**Mentors:** [Shahzaib Kashif](mailto:shazaib@alumni.uit.edu)
+
+**Chat Channel:** [Discord Channel](https://discord.gg/dyRsBgZW)
+
+## Overview
+
+This project aims to integrate and test real-world applications on SoC-Now, a CHISEL-based SoC generator that includes:
+
+- NucleusRV (a parameterized RISC-V Core)
+- Vaquita (an RVV-compatible Vector Coprocessor)
+- Baby Kyber (a Post-Quantum Cryptography Accelerator)
+- Caravan (a parameterized bus generator)
+- Jigsaw (a parameterized peripheral generator)
+
+The goal is to develop and execute high-performance applications that leverage the vector computing (RVV) capabilities of Vaquita and the post-quantum cryptography acceleration provided by Baby Kyber.
+
+## Methodology
+1. Implement Software Applications for the SoC-Now platform.
+    - Vectorized Image Processing (e.g., Edge Detection, Convolution) using Vaquita.
+    - ML Inference Acceleration (Matrix Multiplications, TinyML models) with Vaquita.
+    - Post-Quantum Cryptography (Secure Key Exchange, Encryption/Decryption) with Baby Kyber.
+    - Hybrid Applications (Secure AI with encrypted data using Kyber & Vaquita).
+2. Modify and Extend the SoC-Now software stack to support these applications.
+3. Benchmark Performance Gains by comparing execution times with and without accelerators.
+4. Document and Package the Work so it can be easily used by the RISC-V community.
+
+## Expected Outcomes
+- A set of high-performance applications running on SoC-Now.
+- Performance benchmarks comparing NucleusRV, Vaquita, and Baby Kyber acceleration.
+- Documentation and tutorials to help future developers integrate applications.
+- Code contributions to the open-source SoC-Now repository.
+
+### Skills Required
+- Familiarity with RISC-V architecture and CHISEL-based SoC design.
+- Understanding of RVV (RISC-V Vector Extensions) and cryptographic accelerators.
+- Experience with C/C++ for embedded programming.
+- Knowledge of Python for benchmarking and performance analysis.
