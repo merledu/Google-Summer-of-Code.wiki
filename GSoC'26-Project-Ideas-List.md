@@ -68,7 +68,7 @@ Following are the goals of the project.
 
 **Required Skills:** 
 
-**Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu)
+**Mentors:** [Talha Ahmed](mailto:talhaahmedashraf@gmail.com)
 
 **Chat Channel:** [Join  Channel]()
 
