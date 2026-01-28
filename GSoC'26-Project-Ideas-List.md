@@ -39,7 +39,7 @@ The selected candidate will be expected to collaborate closely with the project 
 
 **Required Skills:** CHISEL, Design verification, Knowledge on operating systems, computer architecture and organization.
 
-**Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu)
+**Mentors:** [Shayan Hassan Baig](5h4.0w0@gmail.com)
 
 **Chat Channel:** [Join  Channel]()
 
