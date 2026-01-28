@@ -1,9 +1,9 @@
 Welcome to the project ideas list for GSoC'26. You are allowed to choose any given project to work on with us or you can suggest your own idea as well.
 
-We encourage you to join our [Discord Server (gsoc-2026)]() to discuss ideas. Please use the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects and you can see the detailed timeline [here](https://developers.google.com/open-source/gsoc/timeline).
+We encourage you to join our [Discord Server (gsoc-2026)](https://discord.gg/CyZuteYY) to discuss ideas. Please use the recommended [Proposal Format](https://github.com/merledu/Google-Summer-of-Code/wiki/GSoC-Proposal-Template) for all projects and you can see the detailed timeline [here](https://developers.google.com/open-source/gsoc/timeline).
 
 
-# Project 01: Vaquita Vector Coprocessor
+# Project 01: Vaquita Vector Coprocessor Integration w/ NucleusRV
 
 **Difficulty:** Hard  
 
@@ -13,7 +13,7 @@ We encourage you to join our [Discord Server (gsoc-2026)]() to discuss ideas. Pl
 
 **Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu)
 
-**Chat Channel:** [Join  Channel]()
+**Chat Channel:** [Join  Channel](https://discord.gg/FB87PZmc)
 
 ## Overview:
 
@@ -39,9 +39,9 @@ The selected candidate will be expected to collaborate closely with the project 
 
 **Required Skills:** CHISEL, Design verification, Knowledge on operating systems, computer architecture and organization.
 
-**Mentors:** [Shayan Hassan Baig](5h4.0w0@gmail.com)
+**Mentors:** [Shayan Hassan Baig](mailto:5h4.0w0@gmail.com)
 
-**Chat Channel:** [Join  Channel]()
+**Chat Channel:** [Join  Channel](https://discord.gg/uXZFsf2A)
 
 ## Overview:
 
@@ -70,7 +70,7 @@ Following are the goals of the project.
 
 **Mentors:** [Talha Ahmed](mailto:talhaahmedashraf@gmail.com)
 
-**Chat Channel:** [Join  Channel]()
+**Chat Channel:** [Join  Channel](https://discord.gg/KE2Wk8UY)
 
 ## Overview:
 
@@ -95,7 +95,7 @@ Following are the goals of the project.
 
 **Mentors:** [Talha Ahmed](mailto:talhaahmedashraf@gmail.com)
 
-**Chat Channel:** [Join  Channel]()
+**Chat Channel:** [Join  Channel](https://discord.gg/2qvun3Wf)
 
 ## Overview:
 
