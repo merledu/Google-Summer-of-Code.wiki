@@ -29,3 +29,76 @@ The selected candidate will be expected to collaborate closely with the project 
 * RTL implementation of remaining vector integer instructions and full vector M instructions following the RVV v1.0 specification.
 * Integration and functional testing within the existing vector execution framework.
 * Complete documentation of the design and implementation.
+
+
+# Project 02: NucleusRV MMU
+
+**Difficulty:** Hard  
+
+**Designation:** 350 hours (large)  
+
+**Required Skills:** CHISEL, Design verification, Knowledge on operating systems, computer architecture and organization.
+
+**Mentors:** [Farhan Ahmed Karim](mailto:faahmed@uit.edu)
+
+**Chat Channel:** [Join  Channel]()
+
+## Overview:
+
+A Memory Management Unit (MMU) is a hardware component within a processor that handles memory access operations between the CPU and physical memory. The MMU performs tasks like virtual address to physical address translation, illegal memory access protection and page table management.
+
+NucleusRV is a RV32 RISC-V core generator written in Constructing Hardware In Scala Embedded Language (CHISEL). It currently supports the I, M, A and F extension. It is a component of a bigger project called “SoC Now”, which is an SoC Generator.
+
+Work is underway to make NucleusRV an application class processor. One such effort is designing and integrating an MMU in NucleusRV.
+
+## Expected Outcomes:
+Following are the goals of the project.
+* Designing the microarchitecture of the MMU.
+* Designing the interface of the MMU module.
+* Integration of the designed MMU in NucleusRV.
+* Parameterization of NucleusRV to include the MMU in the generated core.
+* Verifying the design of the MMU.
+
+
+# Project 03: Quad SPI Flash Integration in Jigsaw
+
+**Difficulty:** Hard  
+
+**Designation:** 350 hours (large)  
+
+**Required Skills:** 
+
+**Mentors:** [Talha Ahmed](mailto:talhaahmedashraf@gmail.com)
+
+**Chat Channel:** [Join  Channel]()
+
+## Overview:
+
+Jigsaw is a platform containing useful peripherals implemented in Constructing Hardware In Scala Embedded Language (CHISEL) that can be attached together to complete an SoC. It provides the designers with pre-made useful peripherals + other IP blocks that provides re-usability and agile development of System On Chips. Jigsaw currently supports the UART and GPIO peripherals. It is a component of the bigger project called “SoC Now”, which is an SoC generator.
+
+This project aims to include a Quad SPI Flash peripheral in Jigsaw to increase the available peripheral list.
+
+## Expected Outcomes:
+Following are the goals of the project.
+* Implementing the Quad SPI protocol in CHISEL.
+* Unit testing the implemented Quad SPI design.
+* Verifying the use of the implemented Quad SPI Flash with an existing RISC-V core.
+
+
+# Project 04: Sparse Matrix
+
+**Difficulty:** Hard  
+
+**Designation:** 350 hours (large)  
+
+**Required Skills:** 
+
+**Mentors:** [Talha Ahmed](mailto:talhaahmedashraf@gmail.com)
+
+**Chat Channel:** [Join  Channel]()
+
+## Overview:
+
+Open-source RISC-V Vector accelerated sparse linear algebra library.
+
+## Expected Outcomes:
