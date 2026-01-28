@@ -17,7 +17,7 @@ We encourage you to join our [Discord Server (gsoc-2026)](https://discord.gg/CyZ
 
 ## Overview:
 
-This project aims to expand the capabilities of the [NucleusRV](https://github.com/merledu/nucleusrv) core by attaching the [RISC-V Vector Extension (RVV v1.0)](https://github.com/riscv/riscv-v-spec/releases/tag/v1.0) in the form of a coprocessor, with a focus on completing the remaining unimplemented vector instructions in the existing vector execution framework. While core vector functionality already exists, several vector instruction classes remain unimplemented. The goal of this project is to bridge that gap and move the vector implementation closer to full RVV v1.0 compliance.
+This project aims to expand the capabilities of the [NucleusRV](https://github.com/merledu/nucleusrv) core by attaching the [RISC-V Vector Extension (RVV v1.0)](https://github.com/riscv/riscv-v-spec/releases/tag/v1.0) based [Vaquita coprocessor](https://github.com/merledu/vaquita), with a focus on completing the remaining unimplemented vector instructions in the existing vector execution framework. While core vector functionality already exists, several vector instruction classes remain unimplemented. The goal of this project is to bridge that gap and move the vector implementation closer to full RVV v1.0 compliance.
 The project will primarily target:
 1. Remaining vector integer instructions.
 2. Vector M (multiplication) instructions.
