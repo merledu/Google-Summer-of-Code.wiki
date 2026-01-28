@@ -35,14 +35,14 @@ The selected candidate will be expected to collaborate closely with the project 
 
 **Difficulty:** Hard  
 
-**Designation:** 350 hours (large)  
+**Designation:** 350 hours (large)
 
 **Required Skills:** CHISEL, Design verification, Knowledge on operating systems, computer architecture and organization.
 
-**Mentors:** [Shayan Hassan Baig](mailto:5h4.0w0@gmail.com)
+**Mentors:** [Shayan Hassan Baig](mailto:talhaahmedashraf@gmail.com)
 
 **Chat Channel:** [Join  Channel](https://discord.gg/uXZFsf2A)
-
+5h4.0w0@gmail.com
 ## Overview:
 
 A Memory Management Unit (MMU) is a hardware component within a processor that handles memory access operations between the CPU and physical memory. The MMU performs tasks like virtual address to physical address translation, illegal memory access protection and page table management.
