@@ -43,6 +43,7 @@ Following are the goals of the project.
 ## Overview:
 
 This project aims to extend [AI4ORG](https://github.com/merledu/ai4org) current text-based hallucination mitigation framework into a multimodal system capable of handling text, images, diagrams, and mixed-document content. The goal is to ensure that model outputs are grounded in both textual and visual evidence, reducing hallucinations in high-stakes domains like policy compliance, banking regulations, and technical manuals.
+
 The project will primarily target:
 * Multimodal retrieval combining text and visual evidence.
 * Vision-language generation for evidence-grounded responses.
