@@ -85,20 +85,31 @@ Following are the goals of the project.
 * Verifying the use of the implemented Quad SPI Flash with an existing RISC-V core.
 
 
-# Project 04: Sparse Matrix
+# Project 04: SPRV: Open-source RISC-V Vector Accelerated Sparse Linear Algebra Library.
 
 **Difficulty:** Hard  
 
 **Designation:** 350 hours (large)  
 
 **Required Skills:** 
+C/C++, Sparse MatMul Algorithms(Row-wise Inner Product), RISC-V Architecture.
 
-**Mentors:** [Talha Ahmed](mailto:talhaahmedashraf@gmail.com)
+**Mentors:** [Talha Ahmed](mailto:tahmed@uitu.edu.pk)
 
 **Chat Channel:** [Join  Channel](https://discord.gg/2qvun3Wf)
 
 ## Overview:
 
-Open-source RISC-V Vector accelerated sparse linear algebra library.
+This project focuses on building an open-source RISC-V Vector (RVV)–accelerated sparse linear algebra library, targeting sparse–sparse matrix multiplication (SpMM), a fundamental primitive in modern AI/ML workloads such as graph neural networks, recommendation systems, and efficient inference. While RISC-V is rapidly emerging as a secure and open computing platform, it currently lacks mature sparse computation libraries comparable to those available on proprietary architectures. 
+
+The mentee will implement reference scalar kernels and develop RVV-optimized implementations, with emphasis on memory-efficient representations, vectorization of irregular workloads, and performance benchmarking on RISC-V platforms. The resulting library will provide a foundational building block for AI frameworks and graph analytics on open hardware, strengthening the RISC-V software ecosystem while enabling efficient and transparent ML computation.
 
 ## Expected Outcomes:
+
+* A clean, documented open-source library.
+* CSR sparse matrix representation.
+* Sparse–sparse matrix multiplication (CSR × CSR → CSR)
+* Scalar reference implementation for correctness.
+* Benchmarking tools to evaluate performance on RISC-V platforms
+
+RVV-optimized kernels for SpMM
