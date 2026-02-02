@@ -110,6 +110,5 @@ The mentee will implement reference scalar kernels and develop RVV-optimized imp
 * CSR sparse matrix representation.
 * Sparse–sparse matrix multiplication (CSR × CSR → CSR)
 * Scalar reference implementation for correctness.
-* Benchmarking tools to evaluate performance on RISC-V platforms
-
-RVV-optimized kernels for SpMM
+* Benchmarking tools to evaluate performance on RISC-V platforms.
+* RVV-optimized kernels for SpMM.
