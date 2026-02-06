@@ -101,7 +101,7 @@ The selected candidate will be expected to collaborate closely with the project 
 
 **Designation:** 350 hours (large)  
 
-**Required Skills:** C/C++, Sparse MatMul Algorithms(Row-wise Inner Product), RISC-V Architecture.
+**Required Skills:** C/C++, Sparse MatMul Algorithms(Row-wise Inner Product), RISC-V Vector ISA.
 
 **Mentors:** [Talha Ahmed](mailto:tahmed@uitu.edu.pk)
 
